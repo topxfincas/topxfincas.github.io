@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <style>
+    body { background-color: #eef2f5; padding: 20px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .card-form { max-width: 800px; margin: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .btn-primary { background-color: #008080; border: none; }
+    .btn-primary:hover { background-color: #006666; }
+
+    #facturaPreviewContainer {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+    }
+
+    .factura-box {
+      width: 750px;
+      padding: 40px;
+      color: #000000;
+      box-sizing: border-box;
+      position: relative;
+    }
+
+    .factura-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      object-fit: cover;
+    }
+
+    /* Fondo semitransparente para legibilidad */
+    .overlay {
+      position: relative;
+      z-index: 2;
+      background-color: rgba(255, 255, 255, 0.45);
+      padding: 35px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(1px);
+    }
+
+    .factura-box h1 {
+      text-align: center;
+      letter-spacing: 3px;
+      font-size: 24px;
+      margin-bottom: 20px;
+      font-weight: 800;
+      color: #000000;
+    }
+
+    .finca-header {
+      text-align: center;
+      font-weight: 800;
+      font-size: 18px;
+      margin-bottom: 25px;
+      color: #000000;
+    }
+
+    .field-group {
+      margin-bottom: 8px;
+      font-size: 15px;
+      line-height: 1.5;
+      font-weight: 600;
+    }
+
+    .section-title {
+      text-align: center;
+      font-weight: 800;
+      font-size: 15px;
+      margin: 22px 0 14px 0;
+      letter-spacing: 1.5px;
+      color: #000000;
+      border-top: 1.5px solid rgba(0,0,0,0.25);
+      border-bottom: 1.5px solid rgba(0,0,0,0.25);
+      padding: 4px 0;
+    }
+
+    mark.highlight-total {
+      background-color: #ffff00 !important;
+      color: #000000 !important;
+      font-weight: bold;
+      padding: 3px 8px;
+      display: inline-block;
+      border-radius: 2px;
+    }
+
+    .signature-section {
+      margin-top: 35px;
+    }
+
+    .signature-title {
+      font-weight: bold;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .signature-img-container {
+      margin: 10px 0;
+    }
+
+    .signature-img {
+      max-width: 220px;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Formulario -->
+  <div class="card card-form p-4">
+    <h3 class="text-center mb-4 text-secondary">FACTURADOR TOPXFINCAS</h3>
+    <form id="facturaForm">
+      
+      <h5 class="text-primary border-bottom pb-2">Información de la Finca</h5>
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <label class="form-label">Numero De Finca</label>
+          <input type="text" class="form-control" id="numFinca" placeholder="Ingresa el numero de la finca a alquilar" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Ubicación Completa</label>
+          <input type="text" class="form-control" id="ubicacion" value="Pradera, Valle del Cauca" required>
+        </div>
+      </div>
+
+      <h5 class="text-primary border-bottom pb-2">Datos del Cliente y Emisión</h5>
+      <div class="row g-3 mb-3">
+        <div class="col-md-4">
+          <label class="form-label">Fecha de Emisión</label>
+          <input type="date" class="form-control" id="fechaEmision" required>
+        </div>
+        <div class="col-md-5">
+          <label class="form-label">Nombre Del Cliente</label>
+          <input type="text" class="form-control" id="cliente" placeholder="Ingresa nombre del cliente" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Documento (CC)</label>
+          <div class="input-group">
+            <span class="input-group-text">CC.</span>
+            <input type="text" class="form-control" id="documento" placeholder="ingresa el número de documento" required>
+          </div>
+        </div>
+      </div>
+
+      <h5 class="text-primary border-bottom pb-2">Detalle de la Estadía</h5>
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <label class="form-label">Ingreso</label>
+          <input type="text" class="form-control" id="fechaIngreso" placeholder="Dia de ingreso a la finca" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Salida</label>
+          <input type="text" class="form-control" id="fechaSalida" placeholder="Dia de salida de la finca" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Noches</label>
+          <input type="number" class="form-control" id="noches" value="" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Días</label>
+          <input type="number" class="form-control" id="dias" value="" required>
+        </div>
+      </div>
+
+      <h5 class="text-primary border-bottom pb-2">Valores y Resumen de Pago</h5>
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <label class="form-label">Cantidad de Personas</label>
+          <input type="number" class="form-control" id="personas" value="" oninput="calcularValores()" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Valor por Persona ($)</label>
+          <input type="number" class="form-control" id="valorPersona" value="" oninput="calcularValores()" required>
+        </div>
+      </div>
+
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <label class="form-label">Abono Recibido ($)</label>
+          <input type="number" class="form-control" id="abonoRecibido" value="" oninput="calcularValores()" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Saldo Pendiente ($)</label>
+          <input type="number" class="form-control" id="saldoPendiente" required>
+        </div>
+      </div>
+
+      <h5 class="text-primary border-bottom pb-2">Firma / Recepción</h5>
+      <div class="row g-3 mb-4">
+        <div class="col-md-12">
+          <label class="form-label">Nombre de quien recibe el pago</label>
+          <input type="text" class="form-control" id="receptorNombre" value="Sebastián Muñoz Guzmán" required>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary w-100 py-2 fw-bold" onclick="generarImagenJPG()">Generar y Descargar Imagen JPG</button>
+    </form>
+    <div id="status" class="mt-3 text-center"></div>
+  </div>
+
+  <!-- Contenedor oculto para la plantilla de la factura -->
+  <div id="facturaPreviewContainer">
+    <div class="factura-box" id="facturaRender">
+      
+      <!-- Imagen de fondo provista por el usuario mediante GitHub Raw -->
+      <img class="factura-bg" id="imgFondoPiscina" src="https://raw.githubusercontent.com/kryszxtech/kryszxtech.github.io/refs/heads/main/Fondo%20Factura.jpeg" crossorigin="anonymous" alt="Fondo Piscina">
+
+      <div class="overlay">
+        <h1>FACTURA DE ALQUILER</h1>
+
+        <div class="finca-header" id="lblFinca">FINCA #006.</div>
+
+        <div class="field-group"><strong>Fecha de emisión:</strong> <span id="lblFechaEmision"></span></div>
+        <div class="field-group"><strong>Cliente:</strong> <span id="lblCliente"></span></div>
+        <div class="field-group"><strong>Documento:</strong> CC. <span id="lblDocumento"></span></div>
+
+        <div class="section-title">DETALLE DEL SERVICIO</div>
+
+        <div class="field-group">Alquiler de Finca #<span id="lblNumFincaDetalle"></span> ubicada en <span id="lblUbicacion"></span>.</div>
+        
+        <br>
+        <div class="field-group"><strong>Fechas de estadía:</strong></div>
+        <div class="field-group">Ingreso: <span id="lblIngreso"></span></div>
+        <div class="field-group">Salida: <span id="lblSalida"></span></div>
+        <div class="field-group">Duración: <span id="lblDuracion"></span></div>
+        <br>
+        <div class="field-group">Cantidad de personas: <span id="lblPersonas"></span></div>
+        <div class="field-group">Valor por persona: $<span id="lblValorPersona"></span></div>
+
+        <br><br>
+        <div class="field-group"><strong>Resumen de pago:</strong></div>
+        <div class="field-group"><span id="lblResumenCalculo"></span></div>
+        <div class="field-group">Abono recibido = $<span id="lblAbono"></span></div>
+        <div class="field-group">Saldo pendiente = $<span id="lblSaldo"></span></div>
+        <div class="field-group" style="margin-top: 10px;">
+          <mark class="highlight-total">Valor total del servicio: $<span id="lblTotalService"></span></mark>
+        </div>
+
+        <br><br>
+        <div class="field-group">
+          <strong>Observaciones:</strong> El presente documento corresponde al alquiler de la finca en las fechas indicadas, bajo las condiciones previamente aceptadas.
+        </div>
+
+        <div class="signature-section">
+          <div class="signature-title">FIRMA DE QUIEN RECIBE EL PAGO</div>
+          <div class="signature-img-container">
+            <img class="signature-img" src="https://raw.githubusercontent.com/kryszxtech/kryszxtech.github.io/refs/heads/main/Firma%20Factura.png" crossorigin="anonymous" alt="Firma Sebastián">
+          </div>
+          <div class="field-group">Nombre: <span id="lblReceptor"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const hoy = new Date().toISOString().split('T')[0];
+      document.getElementById('fechaEmision').value = hoy;
+      calcularValores();
+    });
+
+    function calcularValores() {
+      const personas = Number(document.getElementById('personas').value) || 0;
+      const valorPersona = Number(document.getElementById('valorPersona').value) || 0;
+      const abono = Number(document.getElementById('abonoRecibido').value) || 0;
+
+      const total = personas * valorPersona;
+      const saldo = total - abono;
+
+      document.getElementById('saldoPendiente').value = saldo;
+    }
+
+    function formatearFecha(fechaStr) {
+      if (!fechaStr) return '';
+      const partes = fechaStr.split('-');
+      if (partes.length === 3) {
+        const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+        return `${parseInt(partes[2], 10)}/${meses[parseInt(partes[1], 10) - 1]}/${partes[0]}`;
+      }
+      return fechaStr;
+    }
+
+    function generarImagenJPG() {
+      const status = document.getElementById('status');
+      status.innerHTML = '<span class="text-info fw-bold">Procesando factura en JPG...</span>';
+
+      const fmt = (num) => new Intl.NumberFormat('es-CO').format(num);
+
+      const personas = Number(document.getElementById('personas').value) || 0;
+      const valorPersona = Number(document.getElementById('valorPersona').value) || 0;
+      const total = personas * valorPersona;
+      const abono = Number(document.getElementById('abonoRecibido').value) || 0;
+      const saldo = Number(document.getElementById('saldoPendiente').value) || 0;
+
+      document.getElementById('lblFinca').innerText = `FINCA #${document.getElementById('numFinca').value}.`;
+      document.getElementById('lblNumFincaDetalle').innerText = document.getElementById('numFinca').value;
+      document.getElementById('lblUbicacion').innerText = document.getElementById('ubicacion').value;
+      document.getElementById('lblFechaEmision').innerText = formatearFecha(document.getElementById('fechaEmision').value);
+      document.getElementById('lblCliente').innerText = document.getElementById('cliente').value;
+      document.getElementById('lblDocumento').innerText = document.getElementById('documento').value;
+      document.getElementById('lblIngreso').innerText = document.getElementById('fechaIngreso').value;
+      document.getElementById('lblSalida').innerText = document.getElementById('fechaSalida').value;
+      document.getElementById('lblDuracion').innerText = `${document.getElementById('noches').value} noches / ${document.getElementById('dias').value} días`;
+      document.getElementById('lblPersonas').innerText = personas;
+      document.getElementById('lblValorPersona').innerText = fmt(valorPersona);
+      document.getElementById('lblResumenCalculo').innerText = `${personas} personas x $${fmt(valorPersona)} = $${fmt(total)}`;
+      document.getElementById('lblAbono').innerText = fmt(abono);
+      document.getElementById('lblSaldo').innerText = fmt(saldo);
+      document.getElementById('lblTotalService').innerText = fmt(total);
+      document.getElementById('lblReceptor').innerText = document.getElementById('receptorNombre').value;
+
+      const element = document.getElementById('facturaRender');
+      
+      html2canvas(element, {
+        useCORS: true,
+        allowTaint: true,
+        scale: 2
+      }).then(canvas => {
+        const imageJPG = canvas.toDataURL("image/jpeg", 0.95);
+        
+        const link = document.createElement('a');
+        const nombreCliente = document.getElementById('cliente').value.replace(/\s+/g, '_');
+        link.download = `Factura_Alquiler_${nombreCliente}.jpg`;
+        link.href = imageJPG;
+        link.click();
+
+        status.innerHTML = '<span class="text-success fw-bold">¡Factura descargada en JPG correctamente!</span>';
+      }).catch(err => {
+        status.innerHTML = `<span class="text-danger fw-bold">Error generando la imagen: ${err.message}</span>`;
+      });
+    }
+  </script>
+</body>
+</html>
