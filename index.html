@@ -1,15 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <base target="_top">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
   <style>
-    body { background-color: #eef2f5; padding: 20px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    .card-form { max-width: 800px; margin: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-    .btn-primary { background-color: #008080; border: none; }
-    .btn-primary:hover { background-color: #006666; }
+    body { 
+      background-color: #eef2f5; 
+      padding: 12px; 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    }
+    
+    @media (min-width: 576px) {
+      body { padding: 20px; }
+    }
 
+    .card-form { 
+      max-width: 800px; 
+      margin: auto; 
+      border-radius: 12px; 
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    }
+    
+    .btn-primary { 
+      background-color: #008080; 
+      border: none; 
+    }
+    
+    .btn-primary:hover { 
+      background-color: #006666; 
+    }
+
+    /* Render oculto fijo para conservar dimensiones de la imagen exportada */
     #facturaPreviewContainer {
       position: absolute;
       left: -9999px;
@@ -34,7 +58,6 @@
       object-fit: cover;
     }
 
-    /* Fondo semitransparente para legibilidad */
     .overlay {
       position: relative;
       z-index: 2;
@@ -113,89 +136,88 @@
 </head>
 <body>
 
-  <!-- Formulario -->
-  <div class="card card-form p-4">
-    <h3 class="text-center mb-4 text-secondary">FACTURADOR TOPXFINCAS</h3>
+  <div class="card card-form p-3 p-sm-4">
+    <h3 class="text-center mb-4 text-secondary fs-4 fs-sm-3">FACTURADOR TOPXFINCAS</h3>
     <form id="facturaForm">
       
-      <h5 class="text-primary border-bottom pb-2">Información de la Finca</h5>
+      <h5 class="text-primary border-bottom pb-2 fs-6 fs-sm-5">Información de la Finca</h5>
       <div class="row g-3 mb-3">
-        <div class="col-md-6">
-          <label class="form-label">Numero De Finca</label>
-          <input type="text" class="form-control" id="numFinca" placeholder="Ingresa el numero de la finca a alquilar" required>
+        <div class="col-12 col-md-6">
+          <label class="form-label fw-bold">Número De Finca</label>
+          <input type="text" class="form-control" id="numFinca" placeholder="Ingresa el número de la finca a alquilar" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Ubicación Completa</label>
+        <div class="col-12 col-md-6">
+          <label class="form-label fw-bold">Ubicación Completa</label>
           <input type="text" class="form-control" id="ubicacion" value="Pradera, Valle del Cauca" required>
         </div>
       </div>
 
-      <h5 class="text-primary border-bottom pb-2">Datos del Cliente y Emisión</h5>
+      <h5 class="text-primary border-bottom pb-2 fs-6 fs-sm-5">Datos del Cliente y Emisión</h5>
       <div class="row g-3 mb-3">
-        <div class="col-md-4">
-          <label class="form-label">Fecha de Emisión</label>
+        <div class="col-12 col-sm-6 col-md-4">
+          <label class="form-label fw-bold">Fecha de Emisión</label>
           <input type="date" class="form-control" id="fechaEmision" required>
         </div>
-        <div class="col-md-5">
-          <label class="form-label">Nombre Del Cliente</label>
+        <div class="col-12 col-sm-6 col-md-5">
+          <label class="form-label fw-bold">Nombre Del Cliente</label>
           <input type="text" class="form-control" id="cliente" placeholder="Ingresa nombre del cliente" required>
         </div>
-        <div class="col-md-3">
-          <label class="form-label">Documento (CC)</label>
+        <div class="col-12 col-md-3">
+          <label class="form-label fw-bold">Documento (CC)</label>
           <div class="input-group">
             <span class="input-group-text">CC.</span>
-            <input type="text" class="form-control" id="documento" placeholder="ingresa el número de documento" required>
+            <input type="text" class="form-control" id="documento" placeholder="Número de documento" required>
           </div>
         </div>
       </div>
 
-      <h5 class="text-primary border-bottom pb-2">Detalle de la Estadía</h5>
+      <h5 class="text-primary border-bottom pb-2 fs-6 fs-sm-5">Detalle de la Estadía</h5>
       <div class="row g-3 mb-3">
-        <div class="col-md-6">
-          <label class="form-label">Ingreso</label>
-          <input type="text" class="form-control" id="fechaIngreso" placeholder="Dia de ingreso a la finca" required>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Ingreso</label>
+          <input type="text" class="form-control" id="fechaIngreso" placeholder="Día de ingreso a la finca" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Salida</label>
-          <input type="text" class="form-control" id="fechaSalida" placeholder="Dia de salida de la finca" required>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Salida</label>
+          <input type="text" class="form-control" id="fechaSalida" placeholder="Día de salida de la finca" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Noches</label>
+        <div class="col-6 col-sm-6">
+          <label class="form-label fw-bold">Noches</label>
           <input type="number" class="form-control" id="noches" value="" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Días</label>
+        <div class="col-6 col-sm-6">
+          <label class="form-label fw-bold">Días</label>
           <input type="number" class="form-control" id="dias" value="" required>
         </div>
       </div>
 
-      <h5 class="text-primary border-bottom pb-2">Valores y Resumen de Pago</h5>
+      <h5 class="text-primary border-bottom pb-2 fs-6 fs-sm-5">Valores y Resumen de Pago</h5>
       <div class="row g-3 mb-3">
-        <div class="col-md-6">
-          <label class="form-label">Cantidad de Personas</label>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Cantidad de Personas</label>
           <input type="number" class="form-control" id="personas" value="" oninput="calcularValores()" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Valor por Persona ($)</label>
-          <input type="number" class="form-control" id="valorPersona" value="" oninput="calcularValores()" required>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Valor por Persona ($)</label>
+          <input type="text" class="form-control" id="valorPersona" value="" oninput="formatAndCalculate(this)" placeholder="Ej: 50.000" required>
         </div>
       </div>
 
       <div class="row g-3 mb-3">
-        <div class="col-md-6">
-          <label class="form-label">Abono Recibido ($)</label>
-          <input type="number" class="form-control" id="abonoRecibido" value="" oninput="calcularValores()" required>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Abono Recibido ($)</label>
+          <input type="text" class="form-control" id="abonoRecibido" value="" oninput="formatAndCalculate(this)" placeholder="Ej: 100.000" required>
         </div>
-        <div class="col-md-6">
-          <label class="form-label">Saldo Pendiente ($)</label>
-          <input type="number" class="form-control" id="saldoPendiente" required>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Saldo Pendiente ($)</label>
+          <input type="text" class="form-control" id="saldoPendiente" readonly required>
         </div>
       </div>
 
-      <h5 class="text-primary border-bottom pb-2">Firma / Recepción</h5>
+      <h5 class="text-primary border-bottom pb-2 fs-6 fs-sm-5">Firma / Recepción</h5>
       <div class="row g-3 mb-4">
-        <div class="col-md-12">
-          <label class="form-label">Nombre de quien recibe el pago</label>
+        <div class="col-12">
+          <label class="form-label fw-bold">Nombre de quien recibe el pago</label>
           <input type="text" class="form-control" id="receptorNombre" value="Sebastián Muñoz Guzmán" required>
         </div>
       </div>
@@ -205,11 +227,9 @@
     <div id="status" class="mt-3 text-center"></div>
   </div>
 
-  <!-- Contenedor oculto para la plantilla de la factura -->
   <div id="facturaPreviewContainer">
     <div class="factura-box" id="facturaRender">
       
-      <!-- Imagen de fondo provista por el usuario mediante GitHub Raw -->
       <img class="factura-bg" id="imgFondoPiscina" src="https://raw.githubusercontent.com/topxfincas/topxfincas.github.io/refs/heads/main/Fondo%20Factura.jpeg" crossorigin="anonymous" alt="Fondo Piscina">
 
       <div class="overlay">
@@ -266,15 +286,28 @@
       calcularValores();
     });
 
+    const parseNum = (val) => Number(String(val).replace(/\./g, '')) || 0;
+    const fmtCOP = (num) => new Intl.NumberFormat('es-CO').format(num);
+
+    function formatAndCalculate(input) {
+      let raw = input.value.replace(/\D/g, '');
+      if (raw) {
+        input.value = fmtCOP(Number(raw));
+      } else {
+        input.value = '';
+      }
+      calcularValores();
+    }
+
     function calcularValores() {
-      const personas = Number(document.getElementById('personas').value) || 0;
-      const valorPersona = Number(document.getElementById('valorPersona').value) || 0;
-      const abono = Number(document.getElementById('abonoRecibido').value) || 0;
+      const personas = parseNum(document.getElementById('personas').value);
+      const valorPersona = parseNum(document.getElementById('valorPersona').value);
+      const abono = parseNum(document.getElementById('abonoRecibido').value);
 
       const total = personas * valorPersona;
       const saldo = total - abono;
 
-      document.getElementById('saldoPendiente').value = saldo;
+      document.getElementById('saldoPendiente').value = fmtCOP(saldo);
     }
 
     function formatearFecha(fechaStr) {
@@ -291,13 +324,11 @@
       const status = document.getElementById('status');
       status.innerHTML = '<span class="text-info fw-bold">Procesando factura en JPG...</span>';
 
-      const fmt = (num) => new Intl.NumberFormat('es-CO').format(num);
-
-      const personas = Number(document.getElementById('personas').value) || 0;
-      const valorPersona = Number(document.getElementById('valorPersona').value) || 0;
+      const personas = parseNum(document.getElementById('personas').value);
+      const valorPersona = parseNum(document.getElementById('valorPersona').value);
       const total = personas * valorPersona;
-      const abono = Number(document.getElementById('abonoRecibido').value) || 0;
-      const saldo = Number(document.getElementById('saldoPendiente').value) || 0;
+      const abono = parseNum(document.getElementById('abonoRecibido').value);
+      const saldo = parseNum(document.getElementById('saldoPendiente').value);
 
       document.getElementById('lblFinca').innerText = `FINCA #${document.getElementById('numFinca').value}.`;
       document.getElementById('lblNumFincaDetalle').innerText = document.getElementById('numFinca').value;
@@ -309,11 +340,11 @@
       document.getElementById('lblSalida').innerText = document.getElementById('fechaSalida').value;
       document.getElementById('lblDuracion').innerText = `${document.getElementById('noches').value} noches / ${document.getElementById('dias').value} días`;
       document.getElementById('lblPersonas').innerText = personas;
-      document.getElementById('lblValorPersona').innerText = fmt(valorPersona);
-      document.getElementById('lblResumenCalculo').innerText = `${personas} personas x $${fmt(valorPersona)} = $${fmt(total)}`;
-      document.getElementById('lblAbono').innerText = fmt(abono);
-      document.getElementById('lblSaldo').innerText = fmt(saldo);
-      document.getElementById('lblTotalService').innerText = fmt(total);
+      document.getElementById('lblValorPersona').innerText = fmtCOP(valorPersona);
+      document.getElementById('lblResumenCalculo').innerText = `${personas} personas x $${fmtCOP(valorPersona)} = $${fmtCOP(total)}`;
+      document.getElementById('lblAbono').innerText = fmtCOP(abono);
+      document.getElementById('lblSaldo').innerText = fmtCOP(saldo);
+      document.getElementById('lblTotalService').innerText = fmtCOP(total);
       document.getElementById('lblReceptor').innerText = document.getElementById('receptorNombre').value;
 
       const element = document.getElementById('facturaRender');
