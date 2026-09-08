@@ -217,11 +217,15 @@
         </div>
       </div>
 
-      <!-- Sección Niños Menores de 5 Años (No Pagan) -->
+      <!-- Sección Niños Menores de 5 Años (No Pagan) y Total Manual -->
       <div class="row g-3 mb-3">
-        <div class="col-12">
+        <div class="col-12 col-sm-6">
           <label class="form-label fw-bold">Cantidad de Niños menor a 5 años (No pagan)</label>
           <input type="number" class="form-control" id="ninosMenores" value="0" required>
+        </div>
+        <div class="col-12 col-sm-6">
+          <label class="form-label fw-bold">Cantidad Total de Personas (Manual)</label>
+          <input type="number" class="form-control" id="totalPersonasManual" value="0" placeholder="Ej: 10" required>
         </div>
       </div>
 
@@ -316,6 +320,7 @@
       document.getElementById('personas').value = 0;
       document.getElementById('ninos').value = 0;
       document.getElementById('ninosMenores').value = 0;
+      document.getElementById('totalPersonasManual').value = 0;
     });
 
     const fmtCOP = (num) => new Intl.NumberFormat('es-CO').format(num);
@@ -346,7 +351,9 @@
       const personas = Number(document.getElementById('personas').value) || 0;
       const ninos = Number(document.getElementById('ninos').value) || 0;
       const ninosMenores = Number(document.getElementById('ninosMenores').value) || 0;
-      const totalPersonas = personas + ninos + ninosMenores;
+      
+      // Tomamos el valor directamente del nuevo campo manual en lugar de sumarlo por código
+      const totalPersonas = Number(document.getElementById('totalPersonasManual').value) || 0;
 
       const valorPersona = document.getElementById('valorPersona').value || '0';
       const valorNino = document.getElementById('valorNino').value || '0';
