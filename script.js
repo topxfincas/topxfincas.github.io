@@ -239,7 +239,7 @@ function openDetail(ref) {
   const video = f.video
   ? `<video controls preload="metadata" class="media-video"><source src="${f.video}"></video>`
   : "";
-  const waText = encodeURIComponent(`Hola TOPXFINCAS, quisiera información y disponibilidad de la finca ${f.ref} (${f.title}).`);
+  const waText = encodeURIComponent(`Hola TOPXFINCAS, quisiera información y disponibilidad de la finca ${f.ref}.`);
   const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
   // Si más adelante agregas un enlace directo al video de esta finca, se usará ese.
   // Mientras tanto, el botón dirige al perfil oficial de TOPXFINCAS.
