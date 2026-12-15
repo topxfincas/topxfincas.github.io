@@ -95,95 +95,440 @@ Indica la referencia de la finca, fecha de la reserva, número de personas, núm
 
 La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
     images: [
-      "images/ref_001/1.jpeg",
-      "images/ref_001/2.jpeg",
-      "images/ref_001/3.jpeg",
-      "images/ref_001/4.jpeg",
-      "images/ref_001/5.jpeg",
-      "images/ref_001/6.jpeg",
-      "images/ref_001/7.jpeg",
-      "images/ref_001/8.jpeg",
-      "images/ref_001/9.jpeg",
-      "images/ref_001/10.jpeg",
-      "images/ref_001/11.jpeg",
-      "images/ref_001/12.jpeg",
-      "images/ref_001/13.jpeg",
-      "images/ref_001/14.jpeg",
-      "images/ref_001/15.jpeg",
-      "images/ref_001/16.jpeg",
-      "images/ref_001/17.jpeg",
-      "images/ref_001/18.jpeg",
-      "images/ref_001/19.jpeg",
-      "images/ref_001/20.jpeg"
+      "imagenes/ref_001/1.jpeg",
+      "imagenes/ref_001/2.jpeg",
+      "imagenes/ref_001/3.jpeg",
+      "imagenes/ref_001/4.jpeg",
+      "imagenes/ref_001/5.jpeg",
+      "imagenes/ref_001/6.jpeg",
+      "imagenes/ref_001/7.jpeg",
+      "imagenes/ref_001/8.jpeg",
+      "imagenes/ref_001/9.jpeg",
+      "imagenes/ref_001/10.jpeg"
     ],
     video: ""
   },
   {
     ref: "FINCA 2",
     title: "",
-    location: "Municipio, departamento",
-    people: null, rooms: null, baths: null, pool: "Por confirmar",
-    price: null, rating: "", tag: "NUEVA", category: "familia",
-    description: "Escribe aquí una descripción real de la finca ref_002.",
-    amenities: ["Característica 1", "Característica 2", "Característica 3"],
-    rules: "Agrega aquí las condiciones reales de la propiedad.",
-    images: ["images/ref_002/01.jpg", "images/ref_002/02.jpg", "images/ref_002/03.jpg"],
+    location: "Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca",
+    people: 100,
+    rooms: 5,
+    baths: 6,
+    pool: "Piscina iluminada (profundidad máxima de 1,35 m)",
+    price: 1000000,
+    rating: "",
+    tag: "FINCA",
+    category: "top familia",
+    description: `💰 TARIFA Y ACOMODACIÓN
+
+• Hasta 15 personas: $1.000.000
+• Persona adicional: $66.000
+• Duración: 2 días y 1 noche.
+• Menores de 2 años: no pagan.
+• Niños de 2 a 7 años: pagan el 50% de la tarifa.
+
+🌳 FINCA CAMPESTRE – DOS FINCAS
+
+Un espacio ideal para disfrutar en familia, con amigos o en grupo, rodeado de naturaleza y con excelentes espacios para recrearse, compartir y descansar.
+
+📍 UBICACIÓN Y ACCESO
+• Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca.
+• Acceso mixto: pavimentado y destapado.
+• Amplio parqueadero.
+
+👥 CAPACIDAD
+• Capacidad máxima: hasta 100 personas.
+• Capacidad recomendada para mayor comodidad: hasta 60 personas.
+
+🕙 HORARIOS
+• Ingreso: desde las 10:00 a. m.
+• Salida: hasta las 5:00 p. m. del día siguiente.
+
+🛏️ ALOJAMIENTO
+• 5 habitaciones.
+• Acomodación en camarotes.
+• 6 baños con duchas.
+• Camas con sábanas, sobresábanas y almohadas.
+
+🐶 PET FRIENDLY
+Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios.`,
+    amenities: [
+      "Piscina iluminada (profundidad máxima de 1,35 m)",
+      "Amplias zonas verdes y zona de camping",
+      "Kiosco, hamacas y juegos para niños",
+      "Cancha de microfútbol y cancha de baloncesto",
+      "Billar, billar pool, juego de sapo y parqués",
+      "Asador y bar; cocina al aire libre",
+      "Cocina equipada con elementos básicos y refrigerador",
+      "Lavadora y televisor",
+      "Equipo de sonido y Wi-Fi",
+      "Planta eléctrica",
+      "Amplio parqueadero"
+    ],
+    rules: `📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta: diciembre hasta mediados de enero y Semana Santa.
+• Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+• Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+• El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+📲 PARA CONSULTAR DISPONIBILIDAD
+Indica la referencia de la finca, fecha de la reserva, número de personas, número de niños y cantidad de noches. Con estos datos se confirmará disponibilidad y valor exacto para la fecha solicitada.
+
+La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
+    images: [
+      "imagenes/ref_002/1.jpeg",
+      "imagenes/ref_002/2.jpeg",
+      "imagenes/ref_002/3.jpeg",
+      "imagenes/ref_002/4.jpeg",
+      "imagenes/ref_002/5.jpeg",
+      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/7.jpeg",
+      "imagenes/ref_002/8.jpeg",
+      "imagenes/ref_002/9.jpeg",
+      "imagenes/ref_002/10.jpeg"
+    ],
     video: ""
   },
   {
     ref: "FINCA 3",
     title: "",
-    location: "Municipio, departamento",
-    people: null, rooms: null, baths: null, pool: "Por confirmar",
-    price: null, rating: "", tag: "NUEVA", category: "premium",
-    description: "Escribe aquí una descripción real de la finca ref_003.",
-    amenities: ["Característica 1", "Característica 2", "Característica 3"],
-    rules: "Agrega aquí las condiciones reales de la propiedad.",
-    images: ["images/ref_003/01.jpg", "images/ref_003/02.jpg", "images/ref_003/03.jpg"],
+    location: "Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca",
+    people: 100,
+    rooms: 5,
+    baths: 6,
+    pool: "Piscina iluminada (profundidad máxima de 1,35 m)",
+    price: 1000000,
+    rating: "",
+    tag: "FINCA",
+    category: "top familia",
+    description: `💰 TARIFA Y ACOMODACIÓN
+
+• Hasta 15 personas: $1.000.000
+• Persona adicional: $66.000
+• Duración: 2 días y 1 noche.
+• Menores de 2 años: no pagan.
+• Niños de 2 a 7 años: pagan el 50% de la tarifa.
+
+🌳 FINCA CAMPESTRE – DOS FINCAS
+
+Un espacio ideal para disfrutar en familia, con amigos o en grupo, rodeado de naturaleza y con excelentes espacios para recrearse, compartir y descansar.
+
+📍 UBICACIÓN Y ACCESO
+• Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca.
+• Acceso mixto: pavimentado y destapado.
+• Amplio parqueadero.
+
+👥 CAPACIDAD
+• Capacidad máxima: hasta 100 personas.
+• Capacidad recomendada para mayor comodidad: hasta 60 personas.
+
+🕙 HORARIOS
+• Ingreso: desde las 10:00 a. m.
+• Salida: hasta las 5:00 p. m. del día siguiente.
+
+🛏️ ALOJAMIENTO
+• 5 habitaciones.
+• Acomodación en camarotes.
+• 6 baños con duchas.
+• Camas con sábanas, sobresábanas y almohadas.
+
+🐶 PET FRIENDLY
+Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios.`,
+    amenities: [
+      "Piscina iluminada (profundidad máxima de 1,35 m)",
+      "Amplias zonas verdes y zona de camping",
+      "Kiosco, hamacas y juegos para niños",
+      "Cancha de microfútbol y cancha de baloncesto",
+      "Billar, billar pool, juego de sapo y parqués",
+      "Asador y bar; cocina al aire libre",
+      "Cocina equipada con elementos básicos y refrigerador",
+      "Lavadora y televisor",
+      "Equipo de sonido y Wi-Fi",
+      "Planta eléctrica",
+      "Amplio parqueadero"
+    ],
+    rules: `📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta: diciembre hasta mediados de enero y Semana Santa.
+• Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+• Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+• El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+📲 PARA CONSULTAR DISPONIBILIDAD
+Indica la referencia de la finca, fecha de la reserva, número de personas, número de niños y cantidad de noches. Con estos datos se confirmará disponibilidad y valor exacto para la fecha solicitada.
+
+La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
+    images: [
+      "imagenes/ref_002/1.jpeg",
+      "imagenes/ref_002/2.jpeg",
+      "imagenes/ref_002/3.jpeg",
+      "imagenes/ref_002/4.jpeg",
+      "imagenes/ref_002/5.jpeg",
+      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/7.jpeg",
+      "imagenes/ref_002/8.jpeg",
+      "imagenes/ref_002/9.jpeg",
+      "imagenes/ref_002/10.jpeg"
+    ],
     video: ""
   },
   {
     ref: "FINCA 4",
     title: "",
-    location: "Municipio, departamento",
-    people: null, rooms: null, baths: null, pool: "Por confirmar",
-    price: null, rating: "", tag: "NUEVA", category: "eventos",
-    description: "Escribe aquí una descripción real de la finca ref_004.",
-    amenities: ["Característica 1", "Característica 2", "Característica 3"],
-    rules: "Agrega aquí las condiciones reales de la propiedad.",
-    images: ["images/ref_004/01.jpg", "images/ref_004/02.jpg", "images/ref_004/03.jpg"],
+    location: "Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca",
+    people: 100,
+    rooms: 5,
+    baths: 6,
+    pool: "Piscina iluminada (profundidad máxima de 1,35 m)",
+    price: 1000000,
+    rating: "",
+    tag: "FINCA",
+    category: "top familia",
+    description: `💰 TARIFA Y ACOMODACIÓN
+
+• Hasta 15 personas: $1.000.000
+• Persona adicional: $66.000
+• Duración: 2 días y 1 noche.
+• Menores de 2 años: no pagan.
+• Niños de 2 a 7 años: pagan el 50% de la tarifa.
+
+🌳 FINCA CAMPESTRE – DOS FINCAS
+
+Un espacio ideal para disfrutar en familia, con amigos o en grupo, rodeado de naturaleza y con excelentes espacios para recrearse, compartir y descansar.
+
+📍 UBICACIÓN Y ACCESO
+• Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca.
+• Acceso mixto: pavimentado y destapado.
+• Amplio parqueadero.
+
+👥 CAPACIDAD
+• Capacidad máxima: hasta 100 personas.
+• Capacidad recomendada para mayor comodidad: hasta 60 personas.
+
+🕙 HORARIOS
+• Ingreso: desde las 10:00 a. m.
+• Salida: hasta las 5:00 p. m. del día siguiente.
+
+🛏️ ALOJAMIENTO
+• 5 habitaciones.
+• Acomodación en camarotes.
+• 6 baños con duchas.
+• Camas con sábanas, sobresábanas y almohadas.
+
+🐶 PET FRIENDLY
+Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios.`,
+    amenities: [
+      "Piscina iluminada (profundidad máxima de 1,35 m)",
+      "Amplias zonas verdes y zona de camping",
+      "Kiosco, hamacas y juegos para niños",
+      "Cancha de microfútbol y cancha de baloncesto",
+      "Billar, billar pool, juego de sapo y parqués",
+      "Asador y bar; cocina al aire libre",
+      "Cocina equipada con elementos básicos y refrigerador",
+      "Lavadora y televisor",
+      "Equipo de sonido y Wi-Fi",
+      "Planta eléctrica",
+      "Amplio parqueadero"
+    ],
+    rules: `📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta: diciembre hasta mediados de enero y Semana Santa.
+• Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+• Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+• El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+📲 PARA CONSULTAR DISPONIBILIDAD
+Indica la referencia de la finca, fecha de la reserva, número de personas, número de niños y cantidad de noches. Con estos datos se confirmará disponibilidad y valor exacto para la fecha solicitada.
+
+La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
+    images: [
+      "imagenes/ref_002/1.jpeg",
+      "imagenes/ref_002/2.jpeg",
+      "imagenes/ref_002/3.jpeg",
+      "imagenes/ref_002/4.jpeg",
+      "imagenes/ref_002/5.jpeg",
+      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/7.jpeg",
+      "imagenes/ref_002/8.jpeg",
+      "imagenes/ref_002/9.jpeg",
+      "imagenes/ref_002/10.jpeg"
+    ],
     video: ""
   },
   {
     ref: "FINCA 5",
     title: "",
-    location: "Municipio, departamento",
-    people: null, rooms: null, baths: null, pool: "Por confirmar",
-    price: null, rating: "", tag: "NUEVA", category: "familia premium",
-    description: "Escribe aquí una descripción real de la finca ref_005.",
-    amenities: ["Característica 1", "Característica 2", "Característica 3"],
-    rules: "Agrega aquí las condiciones reales de la propiedad.",
-    images: ["images/ref_005/01.jpg", "images/ref_005/02.jpg", "images/ref_005/03.jpg"],
+    location: "Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca",
+    people: 100,
+    rooms: 5,
+    baths: 6,
+    pool: "Piscina iluminada (profundidad máxima de 1,35 m)",
+    price: 1000000,
+    rating: "",
+    tag: "FINCA",
+    category: "top familia",
+    description: `💰 TARIFA Y ACOMODACIÓN
+
+• Hasta 15 personas: $1.000.000
+• Persona adicional: $66.000
+• Duración: 2 días y 1 noche.
+• Menores de 2 años: no pagan.
+• Niños de 2 a 7 años: pagan el 50% de la tarifa.
+
+🌳 FINCA CAMPESTRE – DOS FINCAS
+
+Un espacio ideal para disfrutar en familia, con amigos o en grupo, rodeado de naturaleza y con excelentes espacios para recrearse, compartir y descansar.
+
+📍 UBICACIÓN Y ACCESO
+• Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca.
+• Acceso mixto: pavimentado y destapado.
+• Amplio parqueadero.
+
+👥 CAPACIDAD
+• Capacidad máxima: hasta 100 personas.
+• Capacidad recomendada para mayor comodidad: hasta 60 personas.
+
+🕙 HORARIOS
+• Ingreso: desde las 10:00 a. m.
+• Salida: hasta las 5:00 p. m. del día siguiente.
+
+🛏️ ALOJAMIENTO
+• 5 habitaciones.
+• Acomodación en camarotes.
+• 6 baños con duchas.
+• Camas con sábanas, sobresábanas y almohadas.
+
+🐶 PET FRIENDLY
+Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios.`,
+    amenities: [
+      "Piscina iluminada (profundidad máxima de 1,35 m)",
+      "Amplias zonas verdes y zona de camping",
+      "Kiosco, hamacas y juegos para niños",
+      "Cancha de microfútbol y cancha de baloncesto",
+      "Billar, billar pool, juego de sapo y parqués",
+      "Asador y bar; cocina al aire libre",
+      "Cocina equipada con elementos básicos y refrigerador",
+      "Lavadora y televisor",
+      "Equipo de sonido y Wi-Fi",
+      "Planta eléctrica",
+      "Amplio parqueadero"
+    ],
+    rules: `📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta: diciembre hasta mediados de enero y Semana Santa.
+• Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+• Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+• El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+📲 PARA CONSULTAR DISPONIBILIDAD
+Indica la referencia de la finca, fecha de la reserva, número de personas, número de niños y cantidad de noches. Con estos datos se confirmará disponibilidad y valor exacto para la fecha solicitada.
+
+La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
+    images: [
+      "imagenes/ref_002/1.jpeg",
+      "imagenes/ref_002/2.jpeg",
+      "imagenes/ref_002/3.jpeg",
+      "imagenes/ref_002/4.jpeg",
+      "imagenes/ref_002/5.jpeg",
+      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/7.jpeg",
+      "imagenes/ref_002/8.jpeg",
+      "imagenes/ref_002/9.jpeg",
+      "imagenes/ref_002/10.jpeg"
+    ],
     video: ""
   },
   {
     ref: "FINCA 6",
     title: "",
-    location: "Municipio, departamento",
-    people: null, rooms: null, baths: null, pool: "Por confirmar",
-    price: null, rating: "", tag: "NUEVA", category: "top eventos",
-    description: "Escribe aquí una descripción real de la finca ref_006.",
-    amenities: ["Característica 1", "Característica 2", "Característica 3"],
-    rules: "Agrega aquí las condiciones reales de la propiedad.",
-    images: ["images/ref_006/01.jpg", "images/ref_006/02.jpg", "images/ref_006/03.jpg"],
+    location: "Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca",
+    people: 100,
+    rooms: 5,
+    baths: 6,
+    pool: "Piscina iluminada (profundidad máxima de 1,35 m)",
+    price: 1000000,
+    rating: "",
+    tag: "FINCA",
+    category: "top familia",
+    description: `💰 TARIFA Y ACOMODACIÓN
+
+• Hasta 15 personas: $1.000.000
+• Persona adicional: $66.000
+• Duración: 2 días y 1 noche.
+• Menores de 2 años: no pagan.
+• Niños de 2 a 7 años: pagan el 50% de la tarifa.
+
+🌳 FINCA CAMPESTRE – DOS FINCAS
+
+Un espacio ideal para disfrutar en familia, con amigos o en grupo, rodeado de naturaleza y con excelentes espacios para recrearse, compartir y descansar.
+
+📍 UBICACIÓN Y ACCESO
+• Aproximadamente 15 minutos desde el parque principal de Pradera, Valle del Cauca.
+• Acceso mixto: pavimentado y destapado.
+• Amplio parqueadero.
+
+👥 CAPACIDAD
+• Capacidad máxima: hasta 100 personas.
+• Capacidad recomendada para mayor comodidad: hasta 60 personas.
+
+🕙 HORARIOS
+• Ingreso: desde las 10:00 a. m.
+• Salida: hasta las 5:00 p. m. del día siguiente.
+
+🛏️ ALOJAMIENTO
+• 5 habitaciones.
+• Acomodación en camarotes.
+• 6 baños con duchas.
+• Camas con sábanas, sobresábanas y almohadas.
+
+🐶 PET FRIENDLY
+Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios.`,
+    amenities: [
+      "Piscina iluminada (profundidad máxima de 1,35 m)",
+      "Amplias zonas verdes y zona de camping",
+      "Kiosco, hamacas y juegos para niños",
+      "Cancha de microfútbol y cancha de baloncesto",
+      "Billar, billar pool, juego de sapo y parqués",
+      "Asador y bar; cocina al aire libre",
+      "Cocina equipada con elementos básicos y refrigerador",
+      "Lavadora y televisor",
+      "Equipo de sonido y Wi-Fi",
+      "Planta eléctrica",
+      "Amplio parqueadero"
+    ],
+    rules: `📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta: diciembre hasta mediados de enero y Semana Santa.
+• Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+• Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+• El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+📲 PARA CONSULTAR DISPONIBILIDAD
+Indica la referencia de la finca, fecha de la reserva, número de personas, número de niños y cantidad de noches. Con estos datos se confirmará disponibilidad y valor exacto para la fecha solicitada.
+
+La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
+    images: [
+      "imagenes/ref_002/1.jpeg",
+      "imagenes/ref_002/2.jpeg",
+      "imagenes/ref_002/3.jpeg",
+      "imagenes/ref_002/4.jpeg",
+      "imagenes/ref_002/5.jpeg",
+      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/7.jpeg",
+      "imagenes/ref_002/8.jpeg",
+      "imagenes/ref_002/9.jpeg",
+      "imagenes/ref_002/10.jpeg"
+    ],
     video: ""
   }
 ];
 
 // Agrega aquí las fotografías de la portada, si deseas una presentación rotativa.
 const heroSlides = [
-  "images/portada/portada-01.jpg",
-  "images/portada/portada-02.jpg"
+  "imagenes/portada/portada-01.jpg",
+  "imagenes/portada/portada-02.jpg"
 ];
 
 const cards = document.querySelector("#cards");
