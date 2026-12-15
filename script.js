@@ -183,7 +183,7 @@ La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. M
       "imagenes/ref_002/3.jpeg",
       "imagenes/ref_002/4.jpeg",
       "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_00/6.jpeg",
+      "imagenes/ref_002/6.jpeg",
       "imagenes/ref_002/7.jpeg",
       "imagenes/ref_002/8.jpeg",
       "imagenes/ref_002/9.jpeg",
@@ -261,16 +261,16 @@ Indica la referencia de la finca, fecha de la reserva, número de personas, núm
 
 La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
     images: [
-      "imagenes/ref_002/1.jpeg",
-      "imagenes/ref_002/2.jpeg",
-      "imagenes/ref_002/3.jpeg",
-      "imagenes/ref_002/4.jpeg",
-      "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_00/6.jpeg",
-      "imagenes/ref_002/7.jpeg",
-      "imagenes/ref_002/8.jpeg",
-      "imagenes/ref_002/9.jpeg",
-      "imagenes/ref_002/10.jpeg"
+      "imagenes/ref_003/1.jpeg",
+      "imagenes/ref_003/2.jpeg",
+      "imagenes/ref_003/3.jpeg",
+      "imagenes/ref_003/4.jpeg",
+      "imagenes/ref_003/5.jpeg",
+      "imagenes/ref_003/6.jpeg",
+      "imagenes/ref_003/7.jpeg",
+      "imagenes/ref_003/8.jpeg",
+      "imagenes/ref_003/9.jpeg",
+      "imagenes/ref_003/10.jpeg"
     ],
     video: ""
   },
@@ -344,16 +344,16 @@ Indica la referencia de la finca, fecha de la reserva, número de personas, núm
 
 La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
     images: [
-      "imagenes/ref_002/1.jpeg",
-      "imagenes/ref_002/2.jpeg",
-      "imagenes/ref_002/3.jpeg",
-      "imagenes/ref_002/4.jpeg",
-      "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_00/6.jpeg",
-      "imagenes/ref_002/7.jpeg",
-      "imagenes/ref_002/8.jpeg",
-      "imagenes/ref_002/9.jpeg",
-      "imagenes/ref_002/10.jpeg"
+      "imagenes/ref_004/1.jpeg",
+      "imagenes/ref_004/2.jpeg",
+      "imagenes/ref_004/3.jpeg",
+      "imagenes/ref_004/4.jpeg",
+      "imagenes/ref_004/5.jpeg",
+      "imagenes/ref_004/6.jpeg",
+      "imagenes/ref_004/7.jpeg",
+      "imagenes/ref_004/8.jpeg",
+      "imagenes/ref_004/9.jpeg",
+      "imagenes/ref_004/10.jpeg"
     ],
     video: ""
   },
@@ -427,16 +427,16 @@ Indica la referencia de la finca, fecha de la reserva, número de personas, núm
 
 La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
     images: [
-      "imagenes/ref_002/1.jpeg",
-      "imagenes/ref_002/2.jpeg",
-      "imagenes/ref_002/3.jpeg",
-      "imagenes/ref_002/4.jpeg",
-      "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_00/6.jpeg",
-      "imagenes/ref_002/7.jpeg",
-      "imagenes/ref_002/8.jpeg",
-      "imagenes/ref_002/9.jpeg",
-      "imagenes/ref_002/10.jpeg"
+      "imagenes/ref_005/1.jpeg",
+      "imagenes/ref_005/2.jpeg",
+      "imagenes/ref_005/3.jpeg",
+      "imagenes/ref_005/4.jpeg",
+      "imagenes/ref_005/5.jpeg",
+      "imagenes/ref_005/6.jpeg",
+      "imagenes/ref_005/7.jpeg",
+      "imagenes/ref_005/8.jpeg",
+      "imagenes/ref_005/9.jpeg",
+      "imagenes/ref_005/10.jpeg"
     ],
     video: ""
   },
@@ -510,16 +510,16 @@ Indica la referencia de la finca, fecha de la reserva, número de personas, núm
 
 La tarifa base es de $1.000.000 hasta 15 personas. Persona adicional: $66.000. Menores de 2 años no pagan; niños de 2 a 7 años pagan el 50%. Ingreso desde las 10:00 a. m. y salida hasta las 5:00 p. m. del día siguiente.`,
     images: [
-      "imagenes/ref_002/1.jpeg",
-      "imagenes/ref_002/2.jpeg",
-      "imagenes/ref_002/3.jpeg",
-      "imagenes/ref_002/4.jpeg",
-      "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_00/6.jpeg",
-      "imagenes/ref_002/7.jpeg",
-      "imagenes/ref_002/8.jpeg",
-      "imagenes/ref_002/9.jpeg",
-      "imagenes/ref_002/10.jpeg"
+      "imagenes/ref_006/1.jpeg",
+      "imagenes/ref_006/2.jpeg",
+      "imagenes/ref_006/3.jpeg",
+      "imagenes/ref_006/4.jpeg",
+      "imagenes/ref_006/5.jpeg",
+      "imagenes/ref_006/6.jpeg",
+      "imagenes/ref_006/7.jpeg",
+      "imagenes/ref_006/8.jpeg",
+      "imagenes/ref_006/9.jpeg",
+      "imagenes/ref_006/10.jpeg"
     ],
     video: ""
   }
