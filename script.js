@@ -9,9 +9,7 @@ const fincas = [
     people: 15,//Este campo es para la capacidad de personas.
     rooms: 5,//Este campo es para las habitaciones.
     price: 1000000,//Este campo es para el precio de la finca.
-    description: `💰 TARIFA Y ACOMODACIÓN
-
-💰 TARIFA Y ACOMODACIÓN
+    description: `
 
 • 👨‍👩‍👧‍👦 Hasta 15 personas: $ 1.000.000.
 • ➕ Persona adicional $ 66.000.
@@ -157,26 +155,17 @@ Capacidad hasta para 120 personas cómodamente, incluye cabaña con jacuzzi y es
     people: 0,
     rooms: 0,
     price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    description: ``,
 
     images: [
-      "imagenes/ref_002/1.jpeg",
-      "imagenes/ref_002/2.jpeg",
-      "imagenes/ref_002/3.jpeg",
-      "imagenes/ref_002/4.jpeg",
-      "imagenes/ref_002/5.jpeg",
-      "imagenes/ref_002/6.jpeg",
-      "imagenes/ref_002/7.jpeg",
-      "imagenes/ref_002/8.jpeg",
-      "imagenes/ref_002/9.jpeg",
-      "imagenes/ref_002/10.jpeg"
+      "imagenes/ref_002/1.jpeg"
     ],
   },
   {
     ref: "FINCA 3",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 50,
+    people: 15,
     rooms: 6,
     price: 850000,
     description: `🌿 FINCA #3 🏡
@@ -205,7 +194,7 @@ Capacidad hasta para 120 personas cómodamente, incluye cabaña con jacuzzi y es
 
 🛏️ ALOJAMIENTO
 
-- 👥 Capacidad de alojamiento para hasta 50 personas.
+- 👥 Capacidad de alojamiento para hasta 65 personas.
 - se entregan cobijas y sábanas
 
 ⚠️ INFORMACIÓN IMPORTANTE
@@ -273,7 +262,10 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_003/7.jpeg",
       "imagenes/ref_003/8.jpeg",
       "imagenes/ref_003/9.jpeg",
-      "imagenes/ref_003/10.jpeg"
+      "imagenes/ref_003/10.jpeg",
+      "imagenes/ref_003/11.jpeg",
+      "imagenes/ref_003/12.jpeg",
+      "imagenes/ref_003/13.jpeg"
     ],
   },
   {
@@ -383,7 +375,9 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_004/7.jpeg",
       "imagenes/ref_004/8.jpeg",
       "imagenes/ref_004/9.jpeg",
-      "imagenes/ref_004/10.jpeg"
+      "imagenes/ref_004/10.jpeg",
+      "imagenes/ref_004/11.jpeg",
+      "imagenes/ref_004/12.jpeg"
     ],
   },
   {
@@ -392,7 +386,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     location: "Pradera - Valle del Cauca",
     people: 15,
     rooms: 6,
-    price: 900000,
+    price: 975000,
     description: `🌿 FINCA #5 🏡
 
 - 👨‍👩‍👧‍👦 Hasta 15 personas: $900.000
@@ -580,17 +574,105 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_006/7.jpeg",
       "imagenes/ref_006/8.jpeg",
       "imagenes/ref_006/9.jpeg",
-      "imagenes/ref_006/10.jpeg"
+      "imagenes/ref_006/10.jpeg",
+      "imagenes/ref_006/11.jpeg",
+      "imagenes/ref_006/12.jpeg",
+      "imagenes/ref_006/13.jpeg"
     ],
+    
   },
   {
     ref: "FINCA 7",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 12,
+    price: 1200000,
+    description: `🌿 FINCA #7 🏡
+
+💰 TARIFA Y ACOMODACIÓN
+
+- 👨‍👩‍👧‍👦 Hasta 15 personas: $1'200.000
+- ➕ Persona adicional: $75.000
+- 📅 Duración: 2 días y 1 noche.
+- 💳 Para confirmar la reserva se requiere el 50% del valor total.
+- 👥 Capacidad máxima: hasta 50 personas.
+
+━━━━━━━━━━━━━━━━━━
+
+🌳 ZONAS Y SERVICIOS
+
+- 🛖 Kiosco grande, ideal para reuniones y eventos.
+- 🅿️ Amplio parqueadero.
+- 🌿 Amplias zonas verdes.
+- 🏕️ Zona ideal para camping.
+- ⚽ Cancha grande de fútbol.
+- 🎉 Espacios ideales para eventos de fin de año, fiestas y celebraciones.
+- ✨ Un lugar perfecto para compartir, disfrutar y crear momentos especiales.
+
+━━━━━━━━━━━━━━━━━━
+
+🍽️ SERVICIO DE ALIMENTACIÓN
+
+¡Despreocúpate de la comida! 😋 También ofrecemos servicio de alimentación bajo pedido.
+
+🥐 Refrigerios.
+☕ Desayunos.
+🍛 Almuerzos.
+🍽️ Comidas.
+
+🔥 DELICIOSAS OPCIONES DE MENÚ
+
+- 🥘 Sancocho preparado en fogón de leña.
+- 🍖 Chuletas.
+- 🥩 Carne a la llanera.
+- 🍴 ¡Y mucho más!
+
+💚 Consulta nuestros planes y opciones de alimentación para complementar tu estadía.
+
+💑 PLANES PARA PAREJAS
+
+❤️ Pregunta por nuestros planes especiales:
+
+- 🌙 Entre semana.
+- 🌅 Fines de semana.
+- 🛖 Cabaña para pareja + desayuno.
+- ☕ Experiencias especiales para disfrutar en pareja.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
       "imagenes/ref_007/1.jpeg",
@@ -600,19 +682,88 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_007/5.jpeg",
       "imagenes/ref_007/6.jpeg",
       "imagenes/ref_007/7.jpeg",
-      "imagenes/ref_007/8.jpeg",
-      "imagenes/ref_007/9.jpeg",
-      "imagenes/ref_007/10.jpeg"
+      "imagenes/ref_007/8.jpeg"
+
     ],
   },
   {
     ref: "FINCA 8",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 3,
+    price: 750000,
+    description: `🌿 FINCA #8 🏡
+
+💰 TARIFA Y ACOMODACIÓN
+
+- 👨‍👩‍👧‍👦 Hasta 15 personas: $750.000
+- ➕ Persona adicional: $45.000
+- 📅 Duración: 2 días y 1 noche.
+- 💳 Para confirmar la reserva se requiere el 50% del valor total.
+- 👥 Capacidad máxima: hasta 30 personas.
+
+━━━━━━━━━━━━━━━━━━
+
+🌳 ZONAS Y SERVICIOS
+
+- 🏊 Piscina grande.
+- 🧒 Piscina para niños tipo jacuzzi
+- 🎉 Salón de eventos pequeño.
+- 🔥 Cocina a leña.
+- 🐸 Juego de sapo.
+- 🎱 Mesa de billar.
+- 🌿 Zona verde.
+- 🌴 Hamacas.
+- 📶 Wi-Fi.
+- 🧊 Refrigerador.
+- 🍳 Cocina equipada con implementos básicos.
+
+🛏️ ALOJAMIENTO
+
+- 🏡 Habitaciones de acomodación múltiple con camarotes.
+- 👥 Capacidad de alojamiento para hasta 30 personas cómodamente en camas.
+
+⚠️ INFORMACIÓN IMPORTANTE
+
+- 🍽️ Se recomienda llevar vasos, cucharas y platos desechables.
+- 🔥 Se recomienda llevar carbón y leña.
+- 🧺 Los visitantes deben llevar sus propias cobijas, ya que la finca no las proporciona.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
       "imagenes/ref_008/1.jpeg",
@@ -621,64 +772,392 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_008/4.jpeg",
       "imagenes/ref_008/5.jpeg",
       "imagenes/ref_008/6.jpeg",
-      "imagenes/ref_008/7.jpeg",
-      "imagenes/ref_008/8.jpeg",
-      "imagenes/ref_008/9.jpeg",
-      "imagenes/ref_008/10.jpeg"
+      "imagenes/ref_008/7.jpeg"
     ],
   },
   {
     ref: "FINCA 9",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 4,
+    price: 825000,
+    description: `🌿 FINCA #9 🏡
+
+💰 TARIFA Y ACOMODACIÓN
+
+- 👨‍👩‍👧‍👦 Hasta 15 personas: $825.000
+- ➕ Persona adicional: $55.000
+- 📅 Duración: 2 días y 1 noche.
+- 👥 La tarifa adicional aplica a partir de 20 personas.
+- 💳 Para confirmar la reserva se requiere el 50% del valor total.
+
+━━━━━━━━━━━━━━━━━━
+
+🌳 ZONAS Y SERVICIOS
+
+- 🏊 Piscina amplia.
+- 🌿 Amplias zonas verdes.
+- 🔭 Excelente mirador.
+- 🎉 Salón para eventos.
+- 🔥 Olla para preparar sancocho.
+- 🍖 Asador.
+- 🔊 Equipo de sonido.
+- 🐸 Juego de sapo.
+- 📶 Wi-Fi.
+- 🧊 Refrigerador.
+- 🍽️ Aproximadamente 20 platos planos.
+- 🌴 Hamaca.
+- 🌅 Vista hacia el lago.
+
+💍 IDEAL PARA EVENTOS Y CELEBRACIONES
+
+🎊 Esta finca cuenta con espacios ideales para realizar eventos especiales como:
+
+- 👑 Celebraciones de 15 años.
+- 💍 Bodas.
+- 🎉 Reuniones familiares.
+- 🥳 Eventos y celebraciones grupales.
+
+🛏️ ALOJAMIENTO
+
+- 🏡 4 habitaciones múltiples.
+- 🛌 Acomodación en camarotes.
+- 👥 Capacidad para hasta 30 personas cómodamente en cama.
+- 🧺 La finca entrega cobijas.
+
+🕙 HORARIOS
+
+- 🔑 Entrada: 11:00 a. m.
+- 🏁 Salida: 5:00 p. m. del día siguiente.
+
+⚠️ INFORMACIÓN IMPORTANTE
+
+- 🍽️ Se recomienda llevar platos y vasos desechables.
+- 🔥 Los visitantes deben llevar leña y carbón.
+- 🚫 No está permitido manipular el lago ni realizar actividades de pesca.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
       "imagenes/ref_009/1.jpeg",
       "imagenes/ref_009/2.jpeg",
       "imagenes/ref_009/3.jpeg",
-      "imagenes/ref_009/4.jpeg",
-      "imagenes/ref_009/5.jpeg",
-      "imagenes/ref_009/6.jpeg",
-      "imagenes/ref_009/7.jpeg",
-      "imagenes/ref_009/8.jpeg",
-      "imagenes/ref_009/9.jpeg",
-      "imagenes/ref_009/10.jpeg"
+      "imagenes/ref_009/4.jpeg"
     ],
   },
   {
     ref: "FINCA 10",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 10,
+    rooms: 4,
+    price: 800000,
+    description: `🏡 FINCA #10 🌿
+
+✨ Disfruta de un espacio ideal para compartir en familia y amigos, rodeado de naturaleza, con piscina, mirador y acceso al río. 💚
+
+━━━━━━━━━━━━━━━━━━
+
+💰 TARIFAS Y CAPACIDAD
+
+👨‍👩‍👧‍👦 Tarifa para 15 personas: $800.000.
+➕ Persona adicional: $50.000 por persona.
+
+🛏️ HABITACIONES Y ALOJAMIENTO
+
+🏡 La finca cuenta con:
+
+- 🛌 4 dormitorios.
+- 👥 Capacidad de alojamiento para hasta 30 personas en camas.
+- 🧺 Se entregan cobijas y sábanas para los huéspedes.
+
+🚿 BAÑOS
+
+- 🚽 2 baños internos.
+- 🚿 1 baño externo con vestidor.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y ZONA BBQ
+
+La finca cuenta con espacios para preparar y disfrutar tus comidas:
+
+- 🔥 Cocina interna con gas.
+- 🪵 Cocina externa con fogón de leña.
+- 🍖 Asador.
+- 🥘 Horno.
+- 🥤 Licuadora y jarra.
+- 🍲 Ollas y cucharones.
+- 🍽️ Cocina totalmente equipada con utensilios básicos.
+
+📌 Importante: los huéspedes deben llevar la leña y el carbón que vayan a utilizar.
+
+🥄 Recomendación: llevar vasos, cucharas y platos plásticos desechables.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 ZONA DE PISCINA Y DESCANSO
+
+- 💦 Piscina con profundidad aproximada de 1,60 metros.
+- 🌴 Hamacas para descansar.
+- ⛰️ Excelente mirador con vista hacia las montañas.
+- 🌿 Sendero ecológico con acceso al río.
+
+━━━━━━━━━━━━━━━━━━
+
+🎯 ENTRETENIMIENTO Y DIVERSIÓN
+
+- 🎱 Mesa de billar pool.
+- 🐸 Juego de sapo.
+- 🃏 Juego de naipes.
+- 🎲 3 juegos de dominó.
+- 🎯 2 juegos de parqués.
+
+━━━━━━━━━━━━━━━━━━
+
+🪑 MOBILIARIO Y COMODIDADES
+
+- 🪑 32 sillas Rimax.
+- 🏖️ 3 sillas playeras.
+- 🪑 3 mesas cómodas para acompañar la zona de sillas playeras.
+- 📺 Televisor.
+- 📶 Wi-Fi.
+- 🔊 Parlante pequeño.
+
+📌 Recomendación sobre el sonido: si deseas disfrutar de música con mayor potencia, te recomendamos llevar un bafle más grande, ya que el parlante que proporciona la finca es pequeño.
+
+⚠️ Importante: la finca no cuenta con ventiladores.
+
+━━━━━━━━━━━━━━━━━━
+
+🚗 UBICACIÓN Y ACCESO
+
+📍 Ubicada aproximadamente a 15 o 20 minutos del parque principal de Pradera, Valle del Cauca.
+
+🛣️ Acceso totalmente pavimentado para mayor comodidad durante el recorrido.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
       "imagenes/ref_0010/1.jpeg",
       "imagenes/ref_0010/2.jpeg",
-      "imagenes/ref_0010/3.jpeg",
-      "imagenes/ref_0010/4.jpeg",
-      "imagenes/ref_0010/5.jpeg",
-      "imagenes/ref_0010/6.jpeg",
-      "imagenes/ref_0010/7.jpeg",
-      "imagenes/ref_0010/8.jpeg",
-      "imagenes/ref_0010/9.jpeg",
-      "imagenes/ref_0010/10.jpeg"
+      "imagenes/ref_0010/3.jpeg"
     ],
   },
     {
     ref: "FINCA 11",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 4,
+    price: 900000,
+    description: `🏡 CASA FINCA – REFERENCIA 11 
+
+
+💰 TARIFAS Y CAPACIDAD
+
+👥 Tarifa por persona: $60
+
+🏡 Precio mínimo para 15 personas: $900.000
+
+
+
+
+🛏️ Capacidad de alojamiento: hasta 20 personas en camas.
+
+⛺ También cuenta con espacio para acampar. Si desean alojar más personas, pueden llevar sus propias carpas o colchonetas.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 ZONA DE PISCINA Y DESCANSO
+
+- 💦 Piscina grande para disfrutar y refrescarse.
+- 🏡 Casa finca cómoda y acogedora para compartir en familia.
+- 🌿 Un ambiente campestre para descansar y disfrutar de una estadía diferente.
+
+━━━━━━━━━━━━━━━━━━
+
+🛏️ HABITACIONES Y ALOJAMIENTO
+
+🏡 La casa finca cuenta con 4 habitaciones:
+
+- 💑 1 habitación matrimonial, ideal para parejas.
+- 👨‍👩‍👧‍👦 3 habitaciones con acomodación múltiple, ideales para grupos y familias.
+- 🛌 Capacidad para 20 personas en camas.
+- 🧺 Se proporcionan cobijas para los huéspedes.
+
+🚿 BAÑOS:
+
+- 🚽 3 baños disponibles.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y ZONA DE PREPARACIÓN DE ALIMENTOS
+
+La casa finca cuenta con una cocina interior equipada para preparar tus alimentos:
+
+- 🥤 Licuadora.
+- 🍲 Ollas.
+- 🔪 Cuchillos.
+- 🥄 Cucharones.
+- 🔧 Picadora.
+- ❄️ Nevera.
+- 🔥 Estufa a gas.
+
+🍖 ZONA EXTERIOR PARA ASADOS
+
+- 🔥 Asador.
+- 🌴 Kiosco pequeño para disfrutar de los asados.
+- 🍽️ Cocina al aire libre ubicada en la parte exterior de la casa.
+- 🪑 3 mesas Rimax.
+
+🥩 Un espacio ideal para preparar un delicioso asado y compartir al aire libre.
+
+📌 Recomendaciones:
+
+- Llevar carbón y leña para utilizar en la zona de asados.
+- Llevar desechables como platos, vasos y cucharas.
+
+━━━━━━━━━━━━━━━━━━
+
+🎯 ENTRETENIMIENTO Y COMODIDADES
+
+- 🐸 Juego de sapo.
+- 📶 Wi-Fi.
+- 📺 Televisor.
+- 🔊 Equipo de sonido pequeño.
+
+━━━━━━━━━━━━━━━━━━
+
+💚 IDEAL PARA COMPARTIR EN FAMILIA
+
+🏡 Esta casa finca es una excelente opción para quienes buscan un hospedaje cómodo, con piscina y las comodidades necesarias para disfrutar en compañía de familiares y amigos.
+
+👨‍👩‍👧‍👦 Un lugar para descansar, preparar un asado, disfrutar de la piscina y pasar un fin de semana diferente. 🌿
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA CASA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
       "imagenes/ref_0011/1.jpeg",
@@ -690,7 +1169,13 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_0011/7.jpeg",
       "imagenes/ref_0011/8.jpeg",
       "imagenes/ref_0011/9.jpeg",
-      "imagenes/ref_0011/10.jpeg"
+      "imagenes/ref_0011/10.jpeg",
+      "imagenes/ref_0011/11.jpeg",
+      "imagenes/ref_0011/12.jpeg",
+      "imagenes/ref_0011/13.jpeg",
+      "imagenes/ref_0011/14.jpeg",
+      "imagenes/ref_0011/15.jpeg",
+      "imagenes/ref_0011/16.jpeg"
     ],
   },
     {
@@ -703,26 +1188,133 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     description: `💰 TARIFA Y ACOMODACIÓN`,
 
     images: [
-      "imagenes/ref_0012/1.jpeg",
-      "imagenes/ref_0012/2.jpeg",
-      "imagenes/ref_0012/3.jpeg",
-      "imagenes/ref_0012/4.jpeg",
-      "imagenes/ref_0012/5.jpeg",
-      "imagenes/ref_0012/6.jpeg",
-      "imagenes/ref_0012/7.jpeg",
-      "imagenes/ref_0012/8.jpeg",
-      "imagenes/ref_0012/9.jpeg",
-      "imagenes/ref_0012/10.jpeg"
+      "imagenes/ref_0012/1.jpeg"
     ],
   },
     {
     ref: "FINCA 13",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 4,
+    price: 750000,
+    description: `🌿 FINCA – REFERENCIA #013✨
+
+✨ ¡Disfruta de una finca campestre ideal para compartir en familia y con amigos! Un espacio perfecto para descansar, divertirse y disfrutar de una estadía rodeada de naturaleza. 💚
+
+━━━━━━━━━━━━━━━━━━
+
+💰 TARIFAS Y CAPACIDAD
+
+👥 Valor por persona: $50.000.
+
+🏡 Reserva mínima de 15 personas: $750.000.
+
+📌 Si asisten menos de 15 personas, se mantiene el valor correspondiente a la reserva mínima de $750.000.
+
+➕ Persona adicional: $46.000.
+
+━━━━━━━━━━━━━━━━━━
+
+🛏️ HABITACIONES Y ALOJAMIENTO
+
+La finca cuenta con 4 habitaciones:
+
+- 💑 2 habitaciones para parejas.
+- 👨‍👩‍👧‍👦 2 habitaciones con acomodación múltiple.
+- 🧺 Se proporcionan cobijas y sábanas para los huéspedes.
+
+🚿 BAÑOS:
+
+- 🚽 2 baños disponibles.
+- 🔝 1 baño en la parte superior.
+- 🔽 1 baño en la parte inferior.
+- ♨️ Ambos baños cuentan con calentador de agua.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 ZONA DE PISCINA Y ESPARCIMIENTO
+
+- 💦 Piscina al aire libre.
+- 📏 Profundidad aproximada de 1,50 metros.
+- 🌳 Amplias zonas verdes.
+- ⛺ Espacio disponible para acampar.
+- 🍖 Zona de asador.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y ZONA DE ASADOS
+
+La finca cuenta con cocina equipada con gas y utensilios para preparar tus alimentos:
+
+- 🍲 Ollas para sancocho.
+- 🥘 Cacerolas.
+- 🥄 Cucharas.
+- 🔪 Cuchillos.
+- 🔥 Asador con leña y carbón incluidos.
+
+📌 Recomendaciones importantes:
+
+- 🥤 Si necesitas licuadora u olla pitadora, debes llevarlas.
+- 🍽️ Llevar vasos, platos y cucharas desechables.
+
+━━━━━━━━━━━━━━━━━━
+
+🎯 ENTRETENIMIENTO Y COMODIDADES
+
+- 🐸 Juego de sapo.
+- 🎲 Juego de dominó.
+- 📶 Internet Wi-Fi.
+- 📺 Televisor.
+
+━━━━━━━━━━━━━━━━━━
+
+🚗 UBICACIÓN Y ACCESO
+
+📍 Ubicada aproximadamente a 15 o 20 minutos del parque principal de Pradera, Valle del Cauca.
+
+🛣️ Cuenta con vía de acceso totalmente pavimentada.
+
+🌊 Se encuentra en una buena zona, cerca de lugares turísticos como el río y Playa Verde, ideal para quienes desean complementar su estadía con paseos y actividades en los alrededores.
+
+━━━━━━━━━━━━━━━━━━
+
+💚 ¡UN PLAN PERFECTO PARA COMPARTIR!
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
       "imagenes/ref_0013/1.jpeg",
@@ -733,8 +1325,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
       "imagenes/ref_0013/6.jpeg",
       "imagenes/ref_0013/7.jpeg",
       "imagenes/ref_0013/8.jpeg",
-      "imagenes/ref_0013/9.jpeg",
-      "imagenes/ref_0013/10.jpeg"
+      "imagenes/ref_0013/9.jpeg"
     ],
   },
     {
