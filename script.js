@@ -135,16 +135,16 @@ Capacidad hasta para 120 personas cómodamente, incluye cabaña con jacuzzi y es
 📲 Escríbenos, pregunta por disponibilidad y reserva tu fecha. 🏡✨`,
 
     images: [
-      "imagenes/ref_001/1.jpeg",
-      "imagenes/ref_001/2.jpeg",
-      "imagenes/ref_001/3.jpeg",
-      "imagenes/ref_001/4.jpeg",
-      "imagenes/ref_001/5.jpeg",
-      "imagenes/ref_001/6.jpeg",
-      "imagenes/ref_001/7.jpeg",
-      "imagenes/ref_001/8.jpeg",
-      "imagenes/ref_001/9.jpeg",
-      "imagenes/ref_001/10.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_001/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_001/10.jpeg"
     ],
     video: ""
   },
@@ -158,7 +158,7 @@ Capacidad hasta para 120 personas cómodamente, incluye cabaña con jacuzzi y es
     description: ``,
 
     images: [
-      "imagenes/ref_002/1.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_002/1.jpeg"
     ],
   },
   {
@@ -253,19 +253,19 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📲 Escríbenos, pregunta por disponibilidad y reserva tu fecha. 🏡✨`,
 
     images: [
-      "imagenes/ref_003/1.jpeg",
-      "imagenes/ref_003/2.jpeg",
-      "imagenes/ref_003/3.jpeg",
-      "imagenes/ref_003/4.jpeg",
-      "imagenes/ref_003/5.jpeg",
-      "imagenes/ref_003/6.jpeg",
-      "imagenes/ref_003/7.jpeg",
-      "imagenes/ref_003/8.jpeg",
-      "imagenes/ref_003/9.jpeg",
-      "imagenes/ref_003/10.jpeg",
-      "imagenes/ref_003/11.jpeg",
-      "imagenes/ref_003/12.jpeg",
-      "imagenes/ref_003/13.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_003/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/10.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/11.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/12.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_003/13.jpeg"
     ],
   },
   {
@@ -366,18 +366,18 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📲 Escríbenos, pregunta por disponibilidad y reserva tu fecha. 🏡✨`,
 
     images: [
-      "imagenes/ref_004/1.jpeg",
-      "imagenes/ref_004/2.jpeg",
-      "imagenes/ref_004/3.jpeg",
-      "imagenes/ref_004/4.jpeg",
-      "imagenes/ref_004/5.jpeg",
-      "imagenes/ref_004/6.jpeg",
-      "imagenes/ref_004/7.jpeg",
-      "imagenes/ref_004/8.jpeg",
-      "imagenes/ref_004/9.jpeg",
-      "imagenes/ref_004/10.jpeg",
-      "imagenes/ref_004/11.jpeg",
-      "imagenes/ref_004/12.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_004/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/10.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/11.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_004/12.jpeg"
     ],
   },
   {
@@ -461,11 +461,11 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📲 Escríbenos, pregunta por disponibilidad y reserva tu fecha. 🏡✨`,
 
     images: [
-      "imagenes/ref_005/1.jpeg",
-      "imagenes/ref_005/2.jpeg",
-      "imagenes/ref_005/3.jpeg",
-      "imagenes/ref_005/4.jpeg",
-      "imagenes/ref_005/5.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_005/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_005/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_005/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_005/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_005/5.jpeg"
     ],
   },
   {
@@ -565,19 +565,19 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📲 Escríbenos, pregunta por disponibilidad y reserva tu fecha. 🏡✨`,
 
     images: [
-      "imagenes/ref_006/1.jpeg",
-      "imagenes/ref_006/2.jpeg",
-      "imagenes/ref_006/3.jpeg",
-      "imagenes/ref_006/4.jpeg",
-      "imagenes/ref_006/5.jpeg",
-      "imagenes/ref_006/6.jpeg",
-      "imagenes/ref_006/7.jpeg",
-      "imagenes/ref_006/8.jpeg",
-      "imagenes/ref_006/9.jpeg",
-      "imagenes/ref_006/10.jpeg",
-      "imagenes/ref_006/11.jpeg",
-      "imagenes/ref_006/12.jpeg",
-      "imagenes/ref_006/13.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_006/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/10.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/11.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/12.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_006/13.jpeg"
     ],
     
   },
@@ -675,14 +675,14 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
-      "imagenes/ref_007/1.jpeg",
-      "imagenes/ref_007/2.jpeg",
-      "imagenes/ref_007/3.jpeg",
-      "imagenes/ref_007/4.jpeg",
-      "imagenes/ref_007/5.jpeg",
-      "imagenes/ref_007/6.jpeg",
-      "imagenes/ref_007/7.jpeg",
-      "imagenes/ref_007/8.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_007/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_007/8.jpeg"
 
     ],
   },
@@ -766,13 +766,13 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
-      "imagenes/ref_008/1.jpeg",
-      "imagenes/ref_008/2.jpeg",
-      "imagenes/ref_008/3.jpeg",
-      "imagenes/ref_008/4.jpeg",
-      "imagenes/ref_008/5.jpeg",
-      "imagenes/ref_008/6.jpeg",
-      "imagenes/ref_008/7.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_008/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_008/7.jpeg"
     ],
   },
   {
@@ -873,10 +873,10 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
-      "imagenes/ref_009/1.jpeg",
-      "imagenes/ref_009/2.jpeg",
-      "imagenes/ref_009/3.jpeg",
-      "imagenes/ref_009/4.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_009/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_009/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_009/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_009/4.jpeg"
     ],
   },
   {
@@ -1017,9 +1017,9 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "imagenes/ref_0010/1.jpeg",
-      "imagenes/ref_0010/2.jpeg",
-      "imagenes/ref_0010/3.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0010/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0010/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0010/3.jpeg"
     ],
   },
     {
@@ -1160,22 +1160,22 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "imagenes/ref_0011/1.jpeg",
-      "imagenes/ref_0011/2.jpeg",
-      "imagenes/ref_0011/3.jpeg",
-      "imagenes/ref_0011/4.jpeg",
-      "imagenes/ref_0011/5.jpeg",
-      "imagenes/ref_0011/6.jpeg",
-      "imagenes/ref_0011/7.jpeg",
-      "imagenes/ref_0011/8.jpeg",
-      "imagenes/ref_0011/9.jpeg",
-      "imagenes/ref_0011/10.jpeg",
-      "imagenes/ref_0011/11.jpeg",
-      "imagenes/ref_0011/12.jpeg",
-      "imagenes/ref_0011/13.jpeg",
-      "imagenes/ref_0011/14.jpeg",
-      "imagenes/ref_0011/15.jpeg",
-      "imagenes/ref_0011/16.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0011/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/10.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/11.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/12.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/13.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/14.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/15.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0011/16.jpeg"
     ],
   },
     {
@@ -1317,15 +1317,15 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.`,
 
     images: [
-      "imagenes/ref_0013/1.jpeg",
-      "imagenes/ref_0013/2.jpeg",
-      "imagenes/ref_0013/3.jpeg",
-      "imagenes/ref_0013/4.jpeg",
-      "imagenes/ref_0013/5.jpeg",
-      "imagenes/ref_0013/6.jpeg",
-      "imagenes/ref_0013/7.jpeg",
-      "imagenes/ref_0013/8.jpeg",
-      "imagenes/ref_0013/9.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0013/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0013/9.jpeg"
     ],
   },
     {
@@ -1338,16 +1338,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     description: `💰 TARIFA Y ACOMODACIÓN`,
 
     images: [
-      "imagenes/ref_0014/1.jpeg",
-      "imagenes/ref_0014/2.jpeg",
-      "imagenes/ref_0014/3.jpeg",
-      "imagenes/ref_0014/4.jpeg",
-      "imagenes/ref_0014/5.jpeg",
-      "imagenes/ref_0014/6.jpeg",
-      "imagenes/ref_0014/7.jpeg",
-      "imagenes/ref_0014/8.jpeg",
-      "imagenes/ref_0014/9.jpeg",
-      "imagenes/ref_0014/10.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0014/1.jpeg",
     ],
   },
     {
@@ -1360,16 +1351,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     description: `💰 TARIFA Y ACOMODACIÓN`,
 
     images: [
-      "imagenes/ref_0015/1.jpeg",
-      "imagenes/ref_0015/2.jpeg",
-      "imagenes/ref_0015/3.jpeg",
-      "imagenes/ref_0015/4.jpeg",
-      "imagenes/ref_0015/5.jpeg",
-      "imagenes/ref_0015/6.jpeg",
-      "imagenes/ref_0015/7.jpeg",
-      "imagenes/ref_0015/8.jpeg",
-      "imagenes/ref_0015/9.jpeg",
-      "imagenes/ref_0015/10.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0015/1.jpeg"
     ],
   }
 ];
