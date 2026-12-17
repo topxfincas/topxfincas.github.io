@@ -1188,7 +1188,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     description: `💰 TARIFA Y ACOMODACIÓN`,
 
     images: [
-      "imagenes/ref_0012/1.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0012/1.jpeg"
     ],
   },
     {
