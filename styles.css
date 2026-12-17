@@ -131,3 +131,15 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:20px;pa
 .tiktok-button:hover{transform:translateY(-2px);background:#292929}
 .tiktok-mark{font-size:20px;line-height:1}
 @media(max-width:600px){.tiktok-section{align-items:stretch;flex-direction:column;padding:19px}.tiktok-button{width:100%;box-sizing:border-box}}
+
+
+/* Visor de fotografías TOPXFINCAS: navegación con flechas y gestos */
+.lightbox.topfincas-viewer{display:flex;align-items:center;justify-content:center;padding:58px 64px 64px;background:rgba(0,0,0,.96);touch-action:pan-y;z-index:9999}
+.lightbox.topfincas-viewer .lightbox-image{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.lightbox.topfincas-viewer button{position:absolute;z-index:2;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.16);border-radius:50%;width:46px;height:46px;font-size:30px;line-height:1}
+.lightbox.topfincas-viewer .lightbox-close{top:14px;right:16px}
+.lightbox.topfincas-viewer .lightbox-prev{left:12px;top:50%;transform:translateY(-50%)}
+.lightbox.topfincas-viewer .lightbox-next{right:12px;top:50%;transform:translateY(-50%)}
+.lightbox.topfincas-viewer .lightbox-counter{position:absolute;bottom:17px;left:50%;transform:translateX(-50%);color:#fff;font:600 14px/1.4 Arial,sans-serif;background:rgba(0,0,0,.45);padding:7px 13px;border-radius:20px}
+.lightbox.topfincas-viewer button[hidden]{display:none}
+@media(max-width:600px){.lightbox.topfincas-viewer{padding:60px 48px 65px}.lightbox.topfincas-viewer button{width:40px;height:40px;font-size:26px}.lightbox.topfincas-viewer .lightbox-prev{left:5px}.lightbox.topfincas-viewer .lightbox-next{right:5px}}

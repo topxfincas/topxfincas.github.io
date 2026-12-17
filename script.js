@@ -1514,17 +1514,74 @@ modal.addEventListener("click", event => {
   if (event.target.hasAttribute("data-close")) closeDetail();
 });
 document.addEventListener("keydown", event => {
+  const lightbox = document.querySelector(".lightbox.topfincas-viewer");
+  if (lightbox) {
+    if (event.key === "Escape") { lightbox.remove(); return; }
+    if (event.key === "ArrowRight") { lightbox.querySelector(".lightbox-next")?.click(); return; }
+    if (event.key === "ArrowLeft") { lightbox.querySelector(".lightbox-prev")?.click(); return; }
+    return;
+  }
   if (event.key === "Escape") closeDetail();
 });
 
 detail.addEventListener("click", event => {
   const media = event.target.closest("[data-light-src]");
   if (!media) return;
+
+  const refText = detail.querySelector(".detail-ref")?.textContent || "";
+  const ref = refText.replace(/^REFERENCIA\s*/i, "").trim();
+  const finca = fincas.find(item => item.ref.toLowerCase() === ref.toLowerCase());
+  const photos = availableImages(finca || {});
+  if (!photos.length) return;
+
+  let currentIndex = photos.indexOf(media.dataset.lightSrc);
+  if (currentIndex < 0) currentIndex = 0;
+  document.querySelector(".lightbox.topfincas-viewer")?.remove();
+
   const lightbox = document.createElement("div");
-  lightbox.className = "lightbox open";
-  lightbox.innerHTML = `<button class="lightbox-close" aria-label="Cerrar">×</button><img src="${media.dataset.lightSrc}" alt="Fotografía ampliada">`;
+  lightbox.className = "lightbox open topfincas-viewer";
+  lightbox.setAttribute("role", "dialog");
+  lightbox.setAttribute("aria-modal", "true");
+  lightbox.setAttribute("aria-label", "Galería de fotografías");
+  lightbox.innerHTML = `
+    <button class="lightbox-close" type="button" aria-label="Cerrar galería">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Fotografía anterior">‹</button>
+    <img class="lightbox-image" alt="Fotografía ampliada">
+    <button class="lightbox-next" type="button" aria-label="Fotografía siguiente">›</button>
+    <div class="lightbox-counter" aria-live="polite"></div>
+  `;
+
+  const image = lightbox.querySelector(".lightbox-image");
+  const counter = lightbox.querySelector(".lightbox-counter");
+  const previous = lightbox.querySelector(".lightbox-prev");
+  const next = lightbox.querySelector(".lightbox-next");
+
+  function showPhoto(index) {
+    currentIndex = (index + photos.length) % photos.length;
+    image.src = photos[currentIndex];
+    counter.textContent = `${currentIndex + 1} / ${photos.length}`;
+    previous.hidden = photos.length < 2;
+    next.hidden = photos.length < 2;
+  }
+
+  previous.addEventListener("click", e => { e.stopPropagation(); showPhoto(currentIndex - 1); });
+  next.addEventListener("click", e => { e.stopPropagation(); showPhoto(currentIndex + 1); });
+  lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.remove());
+  lightbox.addEventListener("click", e => { if (e.target === lightbox) lightbox.remove(); });
+
+  let touchStartX = 0;
+  lightbox.addEventListener("touchstart", e => {
+    touchStartX = e.changedTouches[0].screenX;
+  }, { passive: true });
+  lightbox.addEventListener("touchend", e => {
+    const deltaX = e.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(deltaX) > 45 && photos.length > 1) {
+      showPhoto(currentIndex + (deltaX < 0 ? 1 : -1));
+    }
+  }, { passive: true });
+
+  showPhoto(currentIndex);
   document.body.appendChild(lightbox);
-  lightbox.addEventListener("click", () => lightbox.remove());
 });
 
 (function heroSlideshow() {
