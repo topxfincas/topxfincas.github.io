@@ -1332,10 +1332,128 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     ref: "FINCA 14",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 15,
+    rooms: 3,
+    price: 825000,
+    description: `🏡 FINCA #14 🌿
+
+✨ ¡Ven a disfrutar de una experiencia campestre en un lugar ideal para compartir, descansar y desconectarte de la rutina! Una casa finca acogedora, con piscina, comodidades y una espectacular vista hacia las montañas. 💚
+
+━━━━━━━━━━━━━━━━━━
+
+💰 TARIFAS Y CAPACIDAD
+
+👨‍👩‍👧‍👦 Valor base para 15 personas: $825.000.
+
+💵 Valor de referencia por persona: $55.000.
+
+📌 La reserva tiene un mínimo de 15 personas. Aunque asistan menos, se debe cancelar el valor correspondiente a la reserva mínima.
+
+🛏️ Capacidad de alojamiento: hasta 20 personas cómodamente en camas.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 ZONA DE PISCINA Y DESCANSO
+
+- 💦 Piscina con profundidad máxima de 1,60 metros.
+- 🪜 Cuenta con escaleras para facilitar un acceso seguro.
+- 🛋️ Cómodas poltronas para descansar y compartir.
+- ⛰️ Espectacular vista hacia las montañas.
+- 🌄 Excelente mirador para disfrutar del paisaje.
+
+━━━━━━━━━━━━━━━━━━
+
+🍽️ COMEDOR Y ESPACIOS PARA COMPARTIR
+
+- 🌳 Amplio comedor campestre elaborado en madera.
+- 🪑 22 sillas Rimax.
+- 🛋️ Cómodas poltronas para disfrutar de momentos agradables en compañía de familiares y amigos.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y ZONA DE ASADOS
+
+La casa finca cuenta con cocina totalmente equipada con los utensilios básicos para preparar tus alimentos:
+
+- ❄️ Nevera disponible.
+- 🍖 Asador para tus reuniones.
+- 🔥 Fogón de leña.
+- 🍲 Cocina equipada con implementos básicos.
+
+📌 Recomendación: llevar platos, vasos y cucharas desechables.
+
+━━━━━━━━━━━━━━━━━━
+
+🎶 ENTRETENIMIENTO Y COMODIDADES
+
+- 🔊 Equipo de sonido sin restricción de volumen.
+- 📶 Wi-Fi incluido.
+
+━━━━━━━━━━━━━━━━━━
+
+🛌 RECOMENDACIONES PARA TU ESTADÍA
+
+🧣 Si eres una persona muy friolenta, te recomendamos llevar cobijas abrigadas para disfrutar de una estadía más cómoda.
+
+━━━━━━━━━━━━━━━━━━
+
+🚗 UBICACIÓN Y ACCESO
+
+📍 Ubicada aproximadamente a 30 minutos del parque principal de Pradera, Valle del Cauca.
+
+🛣️ Importante: la vía de acceso es destapada, no está pavimentada.
+
+━━━━━━━━━━━━━━━━━━
+
+💚 ¡UN PLAN PARA DESCANSAR Y DISFRUTAR!
+
+🏡 Esta casa finca campestre es ideal para quienes buscan un lugar cómodo para compartir en grupo, disfrutar de la piscina, preparar un asado y contemplar una hermosa vista a las montañas. 🌄
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA CASA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
       "https://ik.imagekit.io/topxfincas/ref_0014/1.jpeg",
@@ -1345,13 +1463,446 @@ Para brindarte información precisa, escríbenos los siguientes datos:
     ref: "FINCA 15",
     title: "",
     location: "Pradera - Valle del Cauca",
-    people: 0,
-    rooms: 0,
-    price: 0,
-    description: `💰 TARIFA Y ACOMODACIÓN`,
+    people: 1,
+    rooms: 4,
+    price: 75000,
+    description: `🌿 FINCA #15 🏕️
+
+💚 ¡Vive una escapada diferente en plena naturaleza!
+
+Disfruta de una experiencia de descanso, tranquilidad y conexión con la naturaleza. Un lugar ideal para compartir en pareja, en familia o vivir una aventura de camping. ✨
+
+━━━━━━━━━━━━━━━━━━
+
+🎉 Capacidad máxima: hasta 12 personas. 3 cabañas plan pareja y 1 cabaña grande para 6 personas. 
+
+💑 PLAN PAREJA – EXPERIENCIA ROMÁNTICA
+
+❤️ Vive una escapada romántica rodeada de naturaleza.
+
+🏡 Contamos con 3 cabañas exclusivas para parejas, diseñadas para disfrutar de una estadía especial.
+
+💰 Valor por pareja en temporada normal: $150.000.
+
+💵 También puedes encontrar opciones desde $65.000 por persona, según el plan y la acomodación.
+
+🥐 Si deseas incluir desayuno o un plan de alimentación, podemos cotizarlo bajo solicitud, según tus preferencias.
+
+━━━━━━━━━━━━━━━━━━
+
+🏡 CABAÑA PARA GRUPOS Y FAMILIAS
+
+👨‍👩‍👧‍👦 También contamos con una cabaña con capacidad para alojar hasta 6 personas, ideal para compartir en familia o con amigos.
+
+━━━━━━━━━━━━━━━━━━
+
+🏕️ ZONA DE CAMPING
+
+🌳 Contamos con una amplia zona verde ideal para disfrutar de una experiencia de camping.
+
+⛺ Puedes traer tu propia carpa o alquilar con nosotros una carpa equipada con colchón para vivir una experiencia diferente y cómoda.
+
+━━━━━━━━━━━━━━━━━━
+
+🔥 ACTIVIDADES Y COMODIDADES
+
+- 🍖 Asador para compartir deliciosos momentos.
+- 🍳 Cocina para preparar tus propios alimentos.
+- 🐸 Juego de sapo.
+- 🌿 Sendero ecológico con acceso al río.
+- 🌳 Espacios naturales para descansar y disfrutar del aire libre.
+
+━━━━━━━━━━━━━━━━━━
+
+✨ ¡DESCONECTA Y CONÉCTATE CON LA NATURALEZA!
+
+🌿 El lugar perfecto para respirar aire puro, salir de la rutina y crear momentos inolvidables con esa persona especial, tu familia o tus amigos. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 DISPONIBILIDAD Y RESERVAS
+
+💬 Pregunta por disponibilidad, tarifas y más información por interno.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 TEMPORADAS ALTAS
+
+☀️ Se consideran temporadas altas:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 En temporada alta, el plan pareja tiene un incremento de $15.000 aproximadamente dependiendo la cabaña que escojan 
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+━━━━━━━━━━━━━━━━━━
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
       "https://ik.imagekit.io/topxfincas/ref_0015/1.jpeg"
+    ],
+  },
+    {
+    ref: "FINCA 16",
+    title: "",
+    location: "Pradera - Valle del Cauca",
+    people: 15,
+    rooms: 4,
+    price: 975000,
+    description: `🏡 FINCA #16 🌿
+
+✨ ¡Disfruta de una experiencia rodeada de naturaleza, tranquilidad y una espectacular vista panorámica del Valle del Cauca! Un lugar ideal para compartir, descansar y desconectarte de la rutina. 💚
+
+━━━━━━━━━━━━━━━━━━
+
+💰 TARIFAS Y CAPACIDAD
+
+🛏️ Capacidad de alojamiento para hasta 20 personas en camas.
+
+💵 Tarifa: $65.000 por persona.
+
+👥 15 personas: $975.000.
+
+👨‍👩‍👧‍👦 20 personas: $1.300.000.
+
+📌 Si el grupo es menor de 15 personas, se debe cancelar el valor mínimo correspondiente a 15 personas, es decir, $900.000.
+
+⛺ Si desean llevar más personas, pueden consultar la posibilidad de acomodarlas mediante carpas y disfrutar de una experiencia de camping.
+
+━━━━━━━━━━━━━━━━━━
+
+⛰️ ESPECTACULAR MIRADOR PANORÁMICO
+
+🌄 Uno de los mayores atractivos de esta finca es su hermoso mirador panorámico, desde donde podrás contemplar una vista espectacular del Valle del Cauca y de los municipios de Pradera y Florida.
+
+🪑 Cuenta con:
+
+- Sillas para descansar y disfrutar del paisaje.
+- 🏖️ Sillas tipo playeras.
+- 🌅 Un espacio ideal para contemplar los atardeceres y relajarse.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 PISCINA Y ZONA DE RECREACIÓN
+
+- 💦 Piscina con chorros de agua.
+- ✨ Iluminación para disfrutar también durante la noche.
+- ⚽ Pequeña cancha para jugar y compartir.
+
+━━━━━━━━━━━━━━━━━━
+
+🛏️ HABITACIONES Y ALOJAMIENTO
+
+🏡 La finca cuenta con 4 habitaciones de acomodación múltiple, ideales para grupos y familias.
+
+━━━━━━━━━━━━━━━━━━
+
+🎯 ENTRETENIMIENTO Y COMODIDADES
+
+- 🐸 Juego de sapo.
+- 🎲 Juego de parqués.
+- 🎉 Juegos de mesa.
+- 🔊 Parlante mediano para ambientar tus reuniones.
+- 📶 Wi-Fi disponible.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y RECOMENDACIONES
+
+🍲 La cocina cuenta con los implementos básicos para preparar tus alimentos.
+
+📌 Se recomienda llevar:
+
+- 🥤 Vasos desechables.
+- 🍽️ Platos desechables.
+- 🥄 Cucharas desechables.
+
+🧣 Recomendación especial: el clima de la finca es bastante frío, especialmente durante la noche. Por eso, recomendamos que cada persona lleve una buena cobija para disfrutar de una estadía más cómoda.
+
+━━━━━━━━━━━━━━━━━━
+
+🏕️ EXPERIENCIA DE CAMPING Y NATURALEZA
+
+⛺ Si deseas disfrutar de una experiencia diferente, puedes llevar carpas y aprovechar el entorno natural de la finca.
+
+
+
+━━━━━━━━━━━━━━━━━━
+
+🚗 UBICACIÓN Y ACCESO
+
+📍 Ubicada aproximadamente a 40 minutos del casco urbano de Pradera, Valle del Cauca.
+
+🌿 Ideal para quienes buscan tranquilidad, naturaleza y alejarse del ruido de la ciudad.
+
+━━━━━━━━━━━━━━━━━━
+
+💚 ¡UN LUGAR PARA DESCANSAR Y DISFRUTAR!
+
+⛰️ Vive momentos especiales con familiares y amigos, disfruta de su mirador panorámico, contempla los paisajes del Valle del Cauca y aprovecha la tranquilidad que ofrece este espacio campestre. 🌄
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
+
+    images: [
+      "https://ik.imagekit.io/topxfincas/ref_0016/1.jpeg"
+    ],
+  },
+    {
+    ref: "FINCA 17",
+    title: "",
+    location: "Pradera - Valle del Cauca",
+    people: 0,
+    rooms: 0,
+    price: 0,
+    description: ``,
+
+    images: [
+      "https://ik.imagekit.io/topxfincas/ref_0017/1.jpeg"
+    ],
+  },
+    {
+    ref: "FINCA 18",
+    title: "",
+    location: "Pradera - Valle del Cauca",
+    people: 2,
+    rooms: 1,
+    price: 360000,
+    description: `🏡 CABAÑA Y ZONA DE CAMPING #18 🌿
+
+💑 PLAN ESPECIAL PARA PAREJA
+
+💰 Valor: $360.000 por pareja.
+
+━━━━━━━━━━━━━━━━━━
+
+❤️ ¿QUÉ INCLUYE EL PLAN?
+
+🏡 Alojamiento en cabaña para pareja.
+
+🍽️ Alimentación y detalles especiales:
+
+☕ A la llegada: agua de panela con queso.
+🍷 Una botella de vino para compartir en pareja.
+🥓 Una picada para dos personas con limonada.
+🍳 Al día siguiente: dos desayunos y dos almuerzos.
+
+🏊 Piscina de agua natural.
+🏐 Malla para jugar voleibol.
+🌳 Amplias zonas verdes para descansar y compartir.
+🌿 Ambiente tranquilo, rodeado de naturaleza.
+
+⛺ ¿VIENEN MÁS PERSONAS?
+
+También contamos con zona de camping. Si desean hospedarse con más personas llevando carpas, el valor adicional es de $35.000 por persona.
+
+✨ Ideal para parejas, amigos y amantes de la naturaleza que buscan un espacio para relajarse, disfrutar y crear buenos recuerdos.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta, la tarifa aumenta $10.000 adicionales por persona sobre el valor normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
+
+    images: [
+      "https://ik.imagekit.io/topxfincas/ref_0018/1.jpeg"
+    ],
+  },
+    {
+    ref: "FINCA 19",
+    title: "",
+    location: "Pradera - Valle del Cauca",
+    people: 20,
+    rooms: 3,
+    price: 1000000,
+    description: `🏡 FINCA ESTILO A LA ABUELA #19 🌿
+
+👨‍👩‍👧‍👦 CAPACIDAD Y ACOMODACIÓN
+
+🛏️ Capacidad para 20 personas en cama.
+
+💰 Tarifa: $50.000 por persona.
+
+🏡 DISTRIBUCIÓN DE LAS HABITACIONES
+
+🛌 Habitación 1: 2 camas matrimoniales.
+🛌 Habitación 2: 1 cama matrimonial y baño privado.
+🛌 Habitación 3: Acomodación múltiple.
+🛌 Habitación 4: Acomodación múltiple.
+
+🛏️ La finca proporciona cobijas y tendidos para los huéspedes.
+
+━━━━━━━━━━━━━━━━━━
+
+🍳 COCINA Y COMODIDADES
+
+🍽️ Platos, ollas y utensilios de cocina.
+❄️ Nevera para conservar los alimentos.
+🔥 Zona de asador.
+
+🎯 JUEGOS Y ENTRETENIMIENTO
+
+🐸 Juego de sapo.
+🎲 Juego de parqués.
+🁢 Juego de dominó.
+🌴 Hamacas para descansar y relajarse.
+
+━━━━━━━━━━━━━━━━━━
+
+🏊 PISCINA Y ZONAS VERDES
+
+💦 Piscina con profundidad aproximada de 1,80 a 1,90 metros.
+💧 El llenado de la piscina se realiza de acuerdo con la preferencia del grupo.
+🌳 Amplias zonas verdes para compartir y disfrutar.
+
+⛺ ZONA DE CAMPING
+
+Si el grupo desea llevar carpas o colchonetas, puede alojarse un número mayor de personas, ya que la finca cuenta con amplias zonas verdes disponibles para acampar.
+
+━━━━━━━━━━━━━━━━━━
+
+📶 CONECTIVIDAD Y UBICACIÓN
+
+📱 La finca no cuenta con servicio de WiFi, pero dispone de buena señal para teléfonos celulares.
+
+🚗 Vía de acceso totalmente pavimentada.
+📍 Ubicada aproximadamente a 15 minutos del parque principal de Pradera, Valle del Cauca.
+
+🔊 MÚSICA: Se recomienda moderar el volumen según el horario y las políticas establecidas por la finca.
+
+━━━━━━━━━━━━━━━━━━
+
+🐶 PET FRIENDLY
+🐾 Se permiten mascotas bajo la responsabilidad y supervisión de sus propietarios. ❤️
+
+━━━━━━━━━━━━━━━━━━
+
+📲 RESERVAS Y DISPONIBILIDAD
+
+Para brindarte información precisa, escríbenos los siguientes datos:
+
+🏡 Referencia de la finca.
+📅 Fecha de la reserva.
+👨‍👩‍👧‍👦 Número de personas.
+🧒 Número de niños.
+🌙 Cantidad de noches.
+
+✅ Con estos datos te confirmaremos disponibilidad y valor exacto para tu fecha.
+
+━━━━━━━━━━━━━━━━━━
+
+📌 POLÍTICAS Y CONDICIONES
+
+☀️ Temporada alta:
+
+- 🎄 Diciembre hasta mediados de enero.
+- ✝️ Semana Santa.
+
+💰 Durante temporada alta se aplica un recargo de $25.000 adicionales por persona sobre la tarifa normal.
+
+📋 Las tarifas pueden variar cada año y están sujetas a actualización según la temporada, fecha y condiciones de la reserva.
+
+📅 El valor publicado corresponde a una estadía de 2 días y 1 noche.
+
+━━━━━━━━━━━━━━━━━━
+
+🔎 ¿QUIERES CONSULTAR ESTA FINCA?
+
+🏡 Ingresa aquí para consultar disponibilidad y precio.
+
+📲💬 CONSULTAR POR WHATSAPP
+
+🌿 TOP FINCAS 🏡
+✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
+
+    images: [
+      "https://ik.imagekit.io/topxfincas/ref_0019/1.jpeg"
     ],
   }
 ];
@@ -1514,74 +2065,17 @@ modal.addEventListener("click", event => {
   if (event.target.hasAttribute("data-close")) closeDetail();
 });
 document.addEventListener("keydown", event => {
-  const lightbox = document.querySelector(".lightbox.topfincas-viewer");
-  if (lightbox) {
-    if (event.key === "Escape") { lightbox.remove(); return; }
-    if (event.key === "ArrowRight") { lightbox.querySelector(".lightbox-next")?.click(); return; }
-    if (event.key === "ArrowLeft") { lightbox.querySelector(".lightbox-prev")?.click(); return; }
-    return;
-  }
   if (event.key === "Escape") closeDetail();
 });
 
 detail.addEventListener("click", event => {
   const media = event.target.closest("[data-light-src]");
   if (!media) return;
-
-  const refText = detail.querySelector(".detail-ref")?.textContent || "";
-  const ref = refText.replace(/^REFERENCIA\s*/i, "").trim();
-  const finca = fincas.find(item => item.ref.toLowerCase() === ref.toLowerCase());
-  const photos = availableImages(finca || {});
-  if (!photos.length) return;
-
-  let currentIndex = photos.indexOf(media.dataset.lightSrc);
-  if (currentIndex < 0) currentIndex = 0;
-  document.querySelector(".lightbox.topfincas-viewer")?.remove();
-
   const lightbox = document.createElement("div");
-  lightbox.className = "lightbox open topfincas-viewer";
-  lightbox.setAttribute("role", "dialog");
-  lightbox.setAttribute("aria-modal", "true");
-  lightbox.setAttribute("aria-label", "Galería de fotografías");
-  lightbox.innerHTML = `
-    <button class="lightbox-close" type="button" aria-label="Cerrar galería">×</button>
-    <button class="lightbox-prev" type="button" aria-label="Fotografía anterior">‹</button>
-    <img class="lightbox-image" alt="Fotografía ampliada">
-    <button class="lightbox-next" type="button" aria-label="Fotografía siguiente">›</button>
-    <div class="lightbox-counter" aria-live="polite"></div>
-  `;
-
-  const image = lightbox.querySelector(".lightbox-image");
-  const counter = lightbox.querySelector(".lightbox-counter");
-  const previous = lightbox.querySelector(".lightbox-prev");
-  const next = lightbox.querySelector(".lightbox-next");
-
-  function showPhoto(index) {
-    currentIndex = (index + photos.length) % photos.length;
-    image.src = photos[currentIndex];
-    counter.textContent = `${currentIndex + 1} / ${photos.length}`;
-    previous.hidden = photos.length < 2;
-    next.hidden = photos.length < 2;
-  }
-
-  previous.addEventListener("click", e => { e.stopPropagation(); showPhoto(currentIndex - 1); });
-  next.addEventListener("click", e => { e.stopPropagation(); showPhoto(currentIndex + 1); });
-  lightbox.querySelector(".lightbox-close").addEventListener("click", () => lightbox.remove());
-  lightbox.addEventListener("click", e => { if (e.target === lightbox) lightbox.remove(); });
-
-  let touchStartX = 0;
-  lightbox.addEventListener("touchstart", e => {
-    touchStartX = e.changedTouches[0].screenX;
-  }, { passive: true });
-  lightbox.addEventListener("touchend", e => {
-    const deltaX = e.changedTouches[0].screenX - touchStartX;
-    if (Math.abs(deltaX) > 45 && photos.length > 1) {
-      showPhoto(currentIndex + (deltaX < 0 ? 1 : -1));
-    }
-  }, { passive: true });
-
-  showPhoto(currentIndex);
+  lightbox.className = "lightbox open";
+  lightbox.innerHTML = `<button class="lightbox-close" aria-label="Cerrar">×</button><img src="${media.dataset.lightSrc}" alt="Fotografía ampliada">`;
   document.body.appendChild(lightbox);
+  lightbox.addEventListener("click", () => lightbox.remove());
 });
 
 (function heroSlideshow() {
