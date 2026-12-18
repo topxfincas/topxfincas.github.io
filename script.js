@@ -1456,7 +1456,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "https://ik.imagekit.io/topxfincas/ref_0014/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/1.jpeg?updatedAt=1797568002012",
       "https://ik.imagekit.io/topxfincas/ref_0014/2.jpeg",
       "https://ik.imagekit.io/topxfincas/ref_0014/3.jpeg",
       "https://ik.imagekit.io/topxfincas/ref_0014/4.jpeg",
@@ -1552,7 +1552,7 @@ Disfruta de una experiencia de descanso, tranquilidad y conexión con la natural
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "https://ik.imagekit.io/topxfincas/ref_0015/1.jpeg"
+      ""
     ],
   },
     {
@@ -1804,7 +1804,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "https://ik.imagekit.io/topxfincas/ref_0018/1.jpeg"
+      ""
     ],
   },
     {
@@ -1915,7 +1915,7 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "https://ik.imagekit.io/topxfincas/ref_0019/1.jpeg"
+      ""
     ],
   }
 ];
