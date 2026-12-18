@@ -1457,6 +1457,15 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 
     images: [
       "https://ik.imagekit.io/topxfincas/ref_0014/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/5.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/6.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/7.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/8.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/9.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0014/10.jpeg"
     ],
   },
     {
@@ -1692,7 +1701,11 @@ Para brindarte información precisa, escríbenos los siguientes datos:
 ✨ Espacios para compartir, descansar y crear buenos momentos. 💚`,
 
     images: [
-      "https://ik.imagekit.io/topxfincas/ref_0016/1.jpeg"
+      "https://ik.imagekit.io/topxfincas/ref_0016/1.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0016/2.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0016/3.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0016/4.jpeg",
+      "https://ik.imagekit.io/topxfincas/ref_0016/5.jpeg"
     ],
   },
     {
